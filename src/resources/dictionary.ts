@@ -683,6 +683,16 @@ const internationalExam: DictionaryResource[] = [
     languageCategory: 'en',
   },
   {
+  id: 'sat-real-2026',
+  name: 'SAT机考真题词汇925',
+  description: 'SAT机考真题词汇（2023.3-2026.5）',
+  category: '国际考试',
+  url: '/dicts/SAT925_QwertyLearner.json',
+  length: 924,
+  language: 'en',
+  languageCategory: 'en',
+  },
+  {
     id: 'biomedical-terms',
     name: '生物医学专业英语词汇',
     description: '生物医学专业英语词汇',
