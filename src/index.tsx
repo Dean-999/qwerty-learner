@@ -17,6 +17,7 @@ import { BrowserRouter, Navigate, Route, Routes } from 'react-router-dom'
 
 const AnalysisPage = lazy(() => import('./pages/Analysis'))
 const GalleryPage = lazy(() => import('./pages/Gallery-N'))
+const routerBasename = import.meta.env.BASE_URL.replace(/\/$/, '')
 
 if (process.env.NODE_ENV === 'production') {
   // for prod
@@ -38,7 +39,7 @@ function Root() {
     const handleResize = () => {
       const isMobile = window.innerWidth <= 600
       if (!isMobile) {
-        window.location.href = '/'
+        window.location.href = import.meta.env.BASE_URL
       }
       setIsMobile(isMobile)
     }
@@ -49,7 +50,7 @@ function Root() {
 
   return (
     <React.StrictMode>
-      <BrowserRouter basename={REACT_APP_DEPLOY_ENV === 'pages' ? '/qwerty-learner' : ''}>
+      <BrowserRouter basename={routerBasename}>
         <Suspense fallback={<Loading />}>
           <Routes>
             {isMobile ? (

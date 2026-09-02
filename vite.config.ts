@@ -11,10 +11,12 @@ import type { PluginOption } from 'vite'
 
 // https://vitejs.dev/config/
 export default defineConfig(async ({ mode }) => {
+  const repositoryName = process.env.GITHUB_REPOSITORY?.split('/')[1]
   const latestCommitHash = await new Promise<string>((resolve) => {
     return getLastCommit((err, commit) => (err ? 'unknown' : resolve(commit.shortHash)))
   })
   return {
+    base: process.env.REACT_APP_DEPLOY_ENV === 'pages' && repositoryName ? `/${repositoryName}/` : '/',
     plugins: [
       react({ babel: { plugins: [jotaiDebugLabel, jotaiReactRefresh] } }),
       visualizer() as PluginOption,
@@ -37,7 +39,6 @@ export default defineConfig(async ({ mode }) => {
       drop: mode === 'development' ? [] : ['console', 'debugger'],
     },
     define: {
-      REACT_APP_DEPLOY_ENV: JSON.stringify(process.env.REACT_APP_DEPLOY_ENV),
       LATEST_COMMIT_HASH: JSON.stringify(latestCommitHash + (process.env.NODE_ENV === 'production' ? '' : ' (dev)')),
     },
     resolve: {
