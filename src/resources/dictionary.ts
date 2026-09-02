@@ -1365,6 +1365,17 @@ const internationalExam: DictionaryResource[] = [
     languageCategory: 'en',
   },
   {
+    id: 'sat-real-2026',
+    name: 'SAT机考真题词汇925',
+    description: 'SAT机考真题词汇（2023.3-2026.5）',
+    category: '国际考试',
+    tags: ['SAT'],
+    url: '/dicts/SAT925_QwertyLearner.json',
+    length: 924,
+    language: 'en',
+    languageCategory: 'en',
+  },
+  {
     id: 'SATen',
     name: 'SAT en-en',
     description: 'SAT英英',

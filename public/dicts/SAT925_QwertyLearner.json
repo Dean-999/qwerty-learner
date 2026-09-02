@@ -1,0 +1,5546 @@
+[
+  {
+    "name": "prohibitive",
+    "trans": [
+      "adj. excessively high; more than one can afford; restrictive 价格过高的；负担不起的；禁止的"
+    ]
+  },
+  {
+    "name": "pristine",
+    "trans": [
+      "adj. immaculate; intact; unspoiled 原始的；未受损的"
+    ]
+  },
+  {
+    "name": "copious",
+    "trans": [
+      "adj. plentiful; affluent 丰富的；多产的"
+    ]
+  },
+  {
+    "name": "transpose",
+    "trans": [
+      "v. interchange; swap; rearrange 转移；转换；使变位"
+    ]
+  },
+  {
+    "name": "ascribe",
+    "trans": [
+      "vt. attribute; assign; put down 把...归于"
+    ]
+  },
+  {
+    "name": "stipulate",
+    "trans": [
+      "vt. prescribe; specify 规定"
+    ]
+  },
+  {
+    "name": "meticulous",
+    "trans": [
+      "adj. careful; scrupulous; exacting 仔细的；一丝不苟的"
+    ]
+  },
+  {
+    "name": "lament",
+    "trans": [
+      "v. grieve over; complain about; mourn 痛惜；为...哀悼"
+    ]
+  },
+  {
+    "name": "misconstrue",
+    "trans": [
+      "vt. misunderstand 误解"
+    ]
+  },
+  {
+    "name": "affecting",
+    "trans": [
+      "adj. touching, moving 感人的；动人的"
+    ]
+  },
+  {
+    "name": "ingenious",
+    "trans": [
+      "adj. clever; creative 有才华的；有独创性的"
+    ]
+  },
+  {
+    "name": "entail",
+    "trans": [
+      "vt. involve; engender 涉及；必然导致"
+    ]
+  },
+  {
+    "name": "sporadic",
+    "trans": [
+      "adj. occasional; infrequent 零星的；偶尔的"
+    ]
+  },
+  {
+    "name": "sway",
+    "trans": [
+      "v. swing, stagger; influence, control 使摇摆，影响"
+    ]
+  },
+  {
+    "name": "momentous",
+    "trans": [
+      "adj. important 重大的"
+    ]
+  },
+  {
+    "name": "evince",
+    "trans": [
+      "vt. show, reveal 表现出；显示；证明"
+    ]
+  },
+  {
+    "name": "vindicate",
+    "trans": [
+      "vt. justify; declare innocent 证明...有理或无罪"
+    ]
+  },
+  {
+    "name": "buttress",
+    "trans": [
+      "vt. support; strengthen 支持；加固"
+    ]
+  },
+  {
+    "name": "elicit",
+    "trans": [
+      "vt. induce; bring out; occasion 引出"
+    ]
+  },
+  {
+    "name": "palpable",
+    "trans": [
+      "adj. unmistakable; tangible; perceptible 明显的；可触知的；易察觉的"
+    ]
+  },
+  {
+    "name": "outsized / oversized",
+    "trans": [
+      "adj. huge; enormous 特大的"
+    ]
+  },
+  {
+    "name": "substantiate",
+    "trans": [
+      "vt. prove; support 证实"
+    ]
+  },
+  {
+    "name": "mitigate",
+    "trans": [
+      "vt. reduce; lessen; alleviate 缓和；减轻"
+    ]
+  },
+  {
+    "name": "dispute",
+    "trans": [
+      "vt. argue with; question 就…发生争论；质疑 n. quarrel; argument; disagreement 争论"
+    ]
+  },
+  {
+    "name": "capitalize",
+    "trans": [
+      "v. write in capital letters; finance; exploit 以大写字母写；使...资本化；利用"
+    ]
+  },
+  {
+    "name": "repudiate",
+    "trans": [
+      "vt. reject; deny 否认；拒绝承认；拒绝履行；与...断绝关系"
+    ]
+  },
+  {
+    "name": "prestige",
+    "trans": [
+      "n. reputation; status 威望；声望；高的社会地位"
+    ]
+  },
+  {
+    "name": "precede",
+    "trans": [
+      "v. come before; go ahead of 先于；在...之前"
+    ]
+  },
+  {
+    "name": "understated",
+    "trans": [
+      "adj. represented as less significant or important; downplayed 轻描淡写的；低调处理的"
+    ]
+  },
+  {
+    "name": "erratic",
+    "trans": [
+      "adj. irregular; abnormal 不稳定的；古怪的；难以预测的"
+    ]
+  },
+  {
+    "name": "eclipse",
+    "trans": [
+      "vt. overshadow; outshine 遮住...的光；使...黯然失色 n. the total or partial obscuring of one celestial body by another; decline or falling into obscurity 日⻝或月⻝；失势"
+    ]
+  },
+  {
+    "name": "prevail over",
+    "trans": [
+      "win over 胜过..."
+    ]
+  },
+  {
+    "name": "yield",
+    "trans": [
+      "n. production 产量 v. surrender; produce; give 屈服；生产；带来"
+    ]
+  },
+  {
+    "name": "engender",
+    "trans": [
+      "vt. cause; induce; elicit 导致；引发；招致"
+    ]
+  },
+  {
+    "name": "discount",
+    "trans": [
+      "vt. disregard; reject 漠视；低估；贬损"
+    ]
+  },
+  {
+    "name": "renew",
+    "trans": [
+      "vt. restore; resume 使...恢复；重新开始；继续"
+    ]
+  },
+  {
+    "name": "denounce",
+    "trans": [
+      "vt. criticize; condemn 谴责；告发"
+    ]
+  },
+  {
+    "name": "monetize",
+    "trans": [
+      "vt. to utilize ... as a source of profit 将...货币化；将...变现"
+    ]
+  },
+  {
+    "name": "exploit",
+    "trans": [
+      "vt. make use of; abuse 开发；利用；剥削"
+    ]
+  },
+  {
+    "name": "instill",
+    "trans": [
+      "vt. to impart gradually; infuse, fill 灌输；使...逐渐形成"
+    ]
+  },
+  {
+    "name": "assuage",
+    "trans": [
+      "vt. soften; lessen; alleviate 缓和；减轻；平息"
+    ]
+  },
+  {
+    "name": "persist",
+    "trans": [
+      "vi. continue in action or belief; continue to exist; persevere 坚持；持续"
+    ]
+  },
+  {
+    "name": "scrutinize",
+    "trans": [
+      "vt. examine closely 仔细检查"
+    ]
+  },
+  {
+    "name": "scrutiny",
+    "trans": [
+      "n. close examination 仔细观察；仔细检查"
+    ]
+  },
+  {
+    "name": "conceivable",
+    "trans": [
+      "adj. imaginable; plausible 想得到的；可理解的"
+    ]
+  },
+  {
+    "name": "overlook",
+    "trans": [
+      "vt. have a view of; ignore; neglect 俯瞰；忽视"
+    ]
+  },
+  {
+    "name": "supposition",
+    "trans": [
+      "n. speculation; conjecture; view 假定；推测；看法"
+    ]
+  },
+  {
+    "name": "scheme",
+    "trans": [
+      "n. plan 计划；蓝图"
+    ]
+  },
+  {
+    "name": "behold",
+    "trans": [
+      "vt. see; observe 看；观察"
+    ]
+  },
+  {
+    "name": "nuance",
+    "trans": [
+      "n. subtle difference 细微差别"
+    ]
+  },
+  {
+    "name": "magnify",
+    "trans": [
+      "vt. enlarge; exaggerate 放大；增强；夸大"
+    ]
+  },
+  {
+    "name": "appease",
+    "trans": [
+      "vt. calm; ease; alleviate 平息；缓和；绥靖；姑息"
+    ]
+  },
+  {
+    "name": "distract",
+    "trans": [
+      "vt. divert; break concentration of 转移...的注意力；使...分心"
+    ]
+  },
+  {
+    "name": "disregard",
+    "trans": [
+      "vt. ignore; discount; overlook 漠视；不理会；不尊重"
+    ]
+  },
+  {
+    "name": "deteriorate",
+    "trans": [
+      "v. decay; degrade; worsen 退化；下降；恶化"
+    ]
+  },
+  {
+    "name": "precursor",
+    "trans": [
+      "n. forerunner; predecessor 前身；先驱；前兆"
+    ]
+  },
+  {
+    "name": "amplify",
+    "trans": [
+      "vt. enlarge; expand; elaborate on 放大；扩展；详述"
+    ]
+  },
+  {
+    "name": "epitomize",
+    "trans": [
+      "vt. embody; represent; summarize 体现；是...的缩影"
+    ]
+  },
+  {
+    "name": "synopsis",
+    "trans": [
+      "n. summary 概要"
+    ]
+  },
+  {
+    "name": "designation",
+    "trans": [
+      "n. term, title; appointment, nomination 名称；命名；指定；委任"
+    ]
+  },
+  {
+    "name": "prevalence",
+    "trans": [
+      "n. widespread presence; pervasiveness 流行；普遍"
+    ]
+  },
+  {
+    "name": "imitation",
+    "trans": [
+      "n. copy 模仿"
+    ]
+  },
+  {
+    "name": "confound",
+    "trans": [
+      "vt. confuse; perplex 使困惑；混淆"
+    ]
+  },
+  {
+    "name": "convene",
+    "trans": [
+      "v. gather; summon; meet 聚集；召集；开会"
+    ]
+  },
+  {
+    "name": "initiate",
+    "trans": [
+      "vt. begin; introduce; teach about 开始；发起；使...加入/传授"
+    ]
+  },
+  {
+    "name": "indigenous",
+    "trans": [
+      "adj. native 本地的；土生土⻓的"
+    ]
+  },
+  {
+    "name": "extenuate",
+    "trans": [
+      "vt. lessen; mitigate; excuse 减轻（罪责）"
+    ]
+  },
+  {
+    "name": "display",
+    "trans": [
+      "n. exhibition; manifestation; showiness 展览；表演；展品；表现；炫耀 vt. exhibit; manifest; show off 陈列；张贴；展出；显示；炫耀"
+    ]
+  },
+  {
+    "name": "spectacle",
+    "trans": [
+      "n. sight; marvel; performance 精彩的表演；壮观的场面；奇观"
+    ]
+  },
+  {
+    "name": "insuperable",
+    "trans": [
+      "adj. insurmountable; unconquerable 难以克服的；不可逾越的"
+    ]
+  },
+  {
+    "name": "irreproachable",
+    "trans": [
+      "adj. perfect; beyond reproach; blameless 无可指责的；无过失的"
+    ]
+  },
+  {
+    "name": "accentuate",
+    "trans": [
+      "vt. emphasize; stress 以重音读出；强调"
+    ]
+  },
+  {
+    "name": "hesitation",
+    "trans": [
+      "n. reluctance; misgiving 犹豫；疑虑"
+    ]
+  },
+  {
+    "name": "enduring",
+    "trans": [
+      "adj. long-lasting 持久的"
+    ]
+  },
+  {
+    "name": "survey",
+    "trans": [
+      "n. investigation; overview 调查；概述；测绘；检测 vt. observe; interview; value; estimate 调查；评价；检测；测绘；概述；审视"
+    ]
+  },
+  {
+    "name": "pervasive",
+    "trans": [
+      "adj. widespread 普遍的；弥漫的"
+    ]
+  },
+  {
+    "name": "manifestation",
+    "trans": [
+      "n. display; indication; sign 表现；表现形式；症状；显示"
+    ]
+  },
+  {
+    "name": "frivolous",
+    "trans": [
+      "adj. flippant; lacking seriousness 轻浮的；不严肃的"
+    ]
+  },
+  {
+    "name": "conjecture",
+    "trans": [
+      "n. guess; speculate 推测；猜测 vt./vi. guess; speculate 推测"
+    ]
+  },
+  {
+    "name": "inconsequential",
+    "trans": [
+      "adj. insignificant 不重要的"
+    ]
+  },
+  {
+    "name": "nebulous",
+    "trans": [
+      "adj. unclear; cloudy; vague 模糊的"
+    ]
+  },
+  {
+    "name": "protectionist",
+    "trans": [
+      "n. 贸易保护主义者(an advocate of government economic protection for domestic producers through restrictions on foreign competitors)"
+    ]
+  },
+  {
+    "name": "reign",
+    "trans": [
+      "n. rule; monarchy 君主统治时期；当政期 vi. prevail; predominate 占上⻛；统治；支配"
+    ]
+  },
+  {
+    "name": "convoluted",
+    "trans": [
+      "adj. complicated; complex; intricate 错综复杂的；盘根错节的；盘绕的"
+    ]
+  },
+  {
+    "name": "unequivocal",
+    "trans": [
+      "adj. unmistakable; clear 毫不含糊的；明确的"
+    ]
+  },
+  {
+    "name": "precipitate",
+    "trans": [
+      "vt. cause; hasten 引发；加速；沉淀；凝结 adj. hasty; sudden 仓促的；突然的"
+    ]
+  },
+  {
+    "name": "preliminary",
+    "trans": [
+      "adj. introductory; preparatory 初步的；预备的；预赛的 n. introduction; preparation 初步活动；基础；预赛"
+    ]
+  },
+  {
+    "name": "constrict",
+    "trans": [
+      "vt. tighten; compress; shrink 收缩；束缚；缩小；减弱 vi. contract; lessen 收缩"
+    ]
+  },
+  {
+    "name": "deception",
+    "trans": [
+      "n. deceit; trick 欺骗；骗术"
+    ]
+  },
+  {
+    "name": "consist of",
+    "trans": [
+      "be composed of; include 由...组成"
+    ]
+  },
+  {
+    "name": "counteract",
+    "trans": [
+      "vt. offset; counterbalance 抵消；中和"
+    ]
+  },
+  {
+    "name": "counterintuitive",
+    "trans": [
+      "adj. 违背直觉的(contrary to what one would intuitively expect)"
+    ]
+  },
+  {
+    "name": "stabilize",
+    "trans": [
+      "vt. make stable; limit fluctuations of 使稳定平衡；平抑（价格）"
+    ]
+  },
+  {
+    "name": "nurture",
+    "trans": [
+      "vt. bring up; cultivate; promote 培养；养育；扶持"
+    ]
+  },
+  {
+    "name": "ineluctable",
+    "trans": [
+      "adj. unavoidable; inevitable 不可避免的；无法躲避的"
+    ]
+  },
+  {
+    "name": "emulate",
+    "trans": [
+      "v. imitate; compete with 与...竞争；努力赶上；模仿"
+    ]
+  },
+  {
+    "name": "profound",
+    "trans": [
+      "adj. great; deep; far-reaching 巨大的；强烈的；极度的；深奥的"
+    ]
+  },
+  {
+    "name": "inconclusive",
+    "trans": [
+      "adj. unresolved; indecisive 无定论的；无结论的；不确定的"
+    ]
+  },
+  {
+    "name": "inducement",
+    "trans": [
+      "n. promised reward; incentive 刺激；诱因；奖励；贿赂"
+    ]
+  },
+  {
+    "name": "assess",
+    "trans": [
+      "vt. value; evaluate 估算；评价"
+    ]
+  },
+  {
+    "name": "austerity",
+    "trans": [
+      "n. plainness; lack of decoration; restraint; strictness 艰苦；朴素；严厉"
+    ]
+  },
+  {
+    "name": "reverberate",
+    "trans": [
+      "vi. echo; continue to affect 回响；产生严重后果"
+    ]
+  },
+  {
+    "name": "supplant",
+    "trans": [
+      "vt. replace 取代"
+    ]
+  },
+  {
+    "name": "juxtapose",
+    "trans": [
+      "vt. contrast 并置（使形成对比）"
+    ]
+  },
+  {
+    "name": "anticipate",
+    "trans": [
+      "vt. 预料, 期望(look forward to)；先于...发生（act as a forerunner of）"
+    ]
+  },
+  {
+    "name": "idiosyncratic",
+    "trans": [
+      "adj. 独特的（peculiar）"
+    ]
+  },
+  {
+    "name": "unattainable",
+    "trans": [
+      "adj. unachievable; unobtainable 无法实现的；得不到的"
+    ]
+  },
+  {
+    "name": "relevant",
+    "trans": [
+      "adj. pertinent, important; applicable 有关的；重要的；合适的"
+    ]
+  },
+  {
+    "name": "amorphous",
+    "trans": [
+      "adj. confused; shapeless 杂乱的；无定形的"
+    ]
+  },
+  {
+    "name": "customary",
+    "trans": [
+      "adj. traditional; conventional 惯常的；遵照习俗的"
+    ]
+  },
+  {
+    "name": "ameliorate",
+    "trans": [
+      "vt. improve 改善；提高"
+    ]
+  },
+  {
+    "name": "ongoing",
+    "trans": [
+      "adj. under way; in progress 持续的；进行中的"
+    ]
+  },
+  {
+    "name": "preclude",
+    "trans": [
+      "vt. prevent 杜绝；防止"
+    ]
+  },
+  {
+    "name": "coalesce",
+    "trans": [
+      "vi. unite; join together 汇聚 vt. combine; merge 合并"
+    ]
+  },
+  {
+    "name": "augment",
+    "trans": [
+      "vt. add 增加"
+    ]
+  },
+  {
+    "name": "abundant",
+    "trans": [
+      "adj. plenty 大量的"
+    ]
+  },
+  {
+    "name": "coarseness",
+    "trans": [
+      "n. roughness; rudeness 粗糙；粗鲁"
+    ]
+  },
+  {
+    "name": "intermediate",
+    "trans": [
+      "adj. in-between; middle 中间的；过渡的；中级的"
+    ]
+  },
+  {
+    "name": "equivocal",
+    "trans": [
+      "adj. ambiguous 模棱两可的；有歧义的"
+    ]
+  },
+  {
+    "name": "appraise",
+    "trans": [
+      "vt. evaluate 评估；评价"
+    ]
+  },
+  {
+    "name": "placate",
+    "trans": [
+      "vt. calm; soften; appease 抚慰；使息怒"
+    ]
+  },
+  {
+    "name": "catalyze",
+    "trans": [
+      "vt. stimulate 催化；激发"
+    ]
+  },
+  {
+    "name": "equitable",
+    "trans": [
+      "adj. fair 公正的；公平的"
+    ]
+  },
+  {
+    "name": "equity",
+    "trans": [
+      "n. fairness 公正"
+    ]
+  },
+  {
+    "name": "categorize",
+    "trans": [
+      "vt. classify 将...分类"
+    ]
+  },
+  {
+    "name": "commonplace",
+    "trans": [
+      "adj. ordinary; mediocre 普遍的；平淡无奇的 n. a usual or ordinary thing; platitude 寻常事物；陈词滥调"
+    ]
+  },
+  {
+    "name": "superfluous",
+    "trans": [
+      "adj. redundant; surplus 多余的"
+    ]
+  },
+  {
+    "name": "disperse",
+    "trans": [
+      "vt. cause to thin out; dissipate; scatter 驱散; 使消散"
+    ]
+  },
+  {
+    "name": "pessimism",
+    "trans": [
+      "n. negative thinking; lack of hope 悲观"
+    ]
+  },
+  {
+    "name": "exaggerate",
+    "trans": [
+      "v. overstate 夸大"
+    ]
+  },
+  {
+    "name": "neutral",
+    "trans": [
+      "adj. impartial, disinterested; bland; cancelled out; colorless, pale 中立的；中性的；平淡的（无特色的）"
+    ]
+  },
+  {
+    "name": "duplicate",
+    "trans": [
+      "vt. copy; repeat 复制；重复"
+    ]
+  },
+  {
+    "name": "lineage",
+    "trans": [
+      "n. ancestry; family 血统；家族"
+    ]
+  },
+  {
+    "name": "condescending",
+    "trans": [
+      "adj. patronizing; supercilious 有优越感的，居高临下"
+    ]
+  },
+  {
+    "name": "orthodox",
+    "trans": [
+      "adj. conventional 正统的"
+    ]
+  },
+  {
+    "name": "unclassified",
+    "trans": [
+      "adj. not classified; not secret 未分类的；非机密的"
+    ]
+  },
+  {
+    "name": "irrefutable",
+    "trans": [
+      "adj. indisputable; beyond question 无法反驳的"
+    ]
+  },
+  {
+    "name": "imposing",
+    "trans": [
+      "adj. impressive; spectacular; striking 壮观的；雄伟的；令人印象深刻的"
+    ]
+  },
+  {
+    "name": "intricate",
+    "trans": [
+      "adj. complex 错综复杂的"
+    ]
+  },
+  {
+    "name": "daunting",
+    "trans": [
+      "adj. formidable; intimidating 令人望而生畏的"
+    ]
+  },
+  {
+    "name": "scrupulous",
+    "trans": [
+      "adj. circumspect; cautious; conscientious 审慎的；严谨的"
+    ]
+  },
+  {
+    "name": "serenely",
+    "trans": [
+      "adv. quietly; calmly 平静地；安详地"
+    ]
+  },
+  {
+    "name": "venerate",
+    "trans": [
+      "vt. respect 崇敬"
+    ]
+  },
+  {
+    "name": "untenable",
+    "trans": [
+      "adj. refutable; unwarranted; implausible 站不住脚的"
+    ]
+  },
+  {
+    "name": "myriad",
+    "trans": [
+      "adj. countless; innumerable 无数的"
+    ]
+  },
+  {
+    "name": "superficial",
+    "trans": [
+      "adj. surface; shallow 表面上的；肤浅的"
+    ]
+  },
+  {
+    "name": "hideous",
+    "trans": [
+      "adj. ugly; terrible 极其丑陋的；骇人听闻的"
+    ]
+  },
+  {
+    "name": "acclaim",
+    "trans": [
+      "vt. praise; cheer 称赞；喝彩；拥立"
+    ]
+  },
+  {
+    "name": "foresight",
+    "trans": [
+      "n. foreknowledge of events 先⻅之明；远⻅"
+    ]
+  },
+  {
+    "name": "impartial",
+    "trans": [
+      "adj. unbiased; fair 公正的；中立的"
+    ]
+  },
+  {
+    "name": "tip",
+    "trans": [
+      "vi. tilt 倾斜 vt. give a reward to; predict; touch lightly; upset 给小费；预测；轻触；使失衡"
+    ]
+  },
+  {
+    "name": "satiate",
+    "trans": [
+      "vt. satisfy 充分满足"
+    ]
+  },
+  {
+    "name": "ambivalence",
+    "trans": [
+      "n. conflicted feelings 矛盾心理"
+    ]
+  },
+  {
+    "name": "incorporate",
+    "trans": [
+      "vt. include 纳入；使并入；收录"
+    ]
+  },
+  {
+    "name": "spurious",
+    "trans": [
+      "adj. fallacious; deceptive; pretended 站不住脚的；虚假的；伪造的"
+    ]
+  },
+  {
+    "name": "discern",
+    "trans": [
+      "vt. perceive 分辨出；觉察到"
+    ]
+  },
+  {
+    "name": "deficient",
+    "trans": [
+      "adj. incomplete; not sufficient 不完善的；缺少 （be deficient in）"
+    ]
+  },
+  {
+    "name": "exclusive",
+    "trans": [
+      "adj. sole; not including 独有的；唯一的；排斥的；不包括...的"
+    ]
+  },
+  {
+    "name": "embrace",
+    "trans": [
+      "vt. hug; include; willingly accept 拥抱；包括；信奉；欣然接受"
+    ]
+  },
+  {
+    "name": "pugnacious",
+    "trans": [
+      "adj. combative; aggressive; belligerent 好斗的；争强好胜的"
+    ]
+  },
+  {
+    "name": "delusional",
+    "trans": [
+      "adj. suffering from delusions (false beliefs) 妄想的"
+    ]
+  },
+  {
+    "name": "eccentric",
+    "trans": [
+      "adj. unconventional; odd 古怪的；奇特的"
+    ]
+  },
+  {
+    "name": "meager",
+    "trans": [
+      "adj. scanty; inadequate; thin; skinny 少量的；贫乏的；粗略的；瘦削的"
+    ]
+  },
+  {
+    "name": "register",
+    "trans": [
+      "v. record; enroll; show; make an impression 登记；注册；提出（抗议/投诉）；显示；流露出；记住；注意到"
+    ]
+  },
+  {
+    "name": "recognition",
+    "trans": [
+      "n. identification; acknowledgement; official approval; appreciation 认出；识别；承认；赞誉"
+    ]
+  },
+  {
+    "name": "disparate",
+    "trans": [
+      "adj. very different; incompatible 迥然不同的"
+    ]
+  },
+  {
+    "name": "profane",
+    "trans": [
+      "adj. secular; irreverent 渎神的；世俗的 vt. treat with disrespect 亵渎"
+    ]
+  },
+  {
+    "name": "promulgate",
+    "trans": [
+      "vt. promote; proclaim 宣传；颁布"
+    ]
+  },
+  {
+    "name": "rectify",
+    "trans": [
+      "vt. correct; repair 改正；修复"
+    ]
+  },
+  {
+    "name": "individualistic",
+    "trans": [
+      "adj. independent; self-centered 个人主义的；我行我素的"
+    ]
+  },
+  {
+    "name": "homogeneous",
+    "trans": [
+      "adj. uniform; similar 同质化的；同一的"
+    ]
+  },
+  {
+    "name": "conspicuous",
+    "trans": [
+      "adj. noteworthy; visible 显眼的；炫耀的"
+    ]
+  },
+  {
+    "name": "visualize",
+    "trans": [
+      "vt. envision; conjure up; picture 想象；预想"
+    ]
+  },
+  {
+    "name": "deserving",
+    "trans": [
+      "adj. 值得的（worthy, meriting, warranting）"
+    ]
+  },
+  {
+    "name": "exactitude",
+    "trans": [
+      "n. 精确性（being precise or accurate）"
+    ]
+  },
+  {
+    "name": "affinity",
+    "trans": [
+      "n. 类同(resemblance)；喜爱(affection)；密切关系 (relationship)"
+    ]
+  },
+  {
+    "name": "extrapolate",
+    "trans": [
+      "vt. 推断（estimate, conclude）"
+    ]
+  },
+  {
+    "name": "disguise",
+    "trans": [
+      "vt. 伪装；掩盖（camouflage, hide）"
+    ]
+  },
+  {
+    "name": "resilient",
+    "trans": [
+      "adj. flexible, durable 有弹性的；适应能力强的"
+    ]
+  },
+  {
+    "name": "corroborate",
+    "trans": [
+      "vt. 证实（confirm)；支持（support)"
+    ]
+  },
+  {
+    "name": "manifest",
+    "trans": [
+      "adj. obvious, evident 明显的 v. show, display 显示；证明"
+    ]
+  },
+  {
+    "name": "hew out",
+    "trans": [
+      "to make or shape something large by cutting 凿成（雕像）；开辟，干出一番（事业）"
+    ]
+  },
+  {
+    "name": "conception",
+    "trans": [
+      "n. idea; plan 观念；构想"
+    ]
+  },
+  {
+    "name": "reluctant",
+    "trans": [
+      "adj. unwilling 不情愿的"
+    ]
+  },
+  {
+    "name": "ineligible",
+    "trans": [
+      "adj. unqualified 不合格的；无资格的"
+    ]
+  },
+  {
+    "name": "suspicious",
+    "trans": [
+      "adj. dubious; unbelievable 怀疑的；可疑的"
+    ]
+  },
+  {
+    "name": "antagonistic",
+    "trans": [
+      "adj. mutually opposed; hostile 敌对的；相对抗的"
+    ]
+  },
+  {
+    "name": "complicate",
+    "trans": [
+      "vt. make ... complex or complicated 使复杂化"
+    ]
+  },
+  {
+    "name": "mimic",
+    "trans": [
+      "vt. imitate; copy 模仿"
+    ]
+  },
+  {
+    "name": "partition",
+    "trans": [
+      "n. wall; screen 隔断（墙，扇等） vt. divide, separate 分隔"
+    ]
+  },
+  {
+    "name": "precarious",
+    "trans": [
+      "adj. dangerous; unstable 危险的；不稳固的"
+    ]
+  },
+  {
+    "name": "vacate",
+    "trans": [
+      "vt. resign from; give up; leave empty 辞去；腾出，退出"
+    ]
+  },
+  {
+    "name": "benevolent",
+    "trans": [
+      "adj. charitable; kind 仁慈的；善意的"
+    ]
+  },
+  {
+    "name": "tempting",
+    "trans": [
+      "adj. enticing; alluring 诱人的"
+    ]
+  },
+  {
+    "name": "vacillate",
+    "trans": [
+      "vi. hesitate; waver 犹豫不决"
+    ]
+  },
+  {
+    "name": "detractor",
+    "trans": [
+      "n. belittler; critic 贬低者；诋毁者"
+    ]
+  },
+  {
+    "name": "banal",
+    "trans": [
+      "adj. commonplace; trite; stock 平庸的；乏味的"
+    ]
+  },
+  {
+    "name": "dogmatic",
+    "trans": [
+      "adj. 教条的；武断的(being certain that your beliefs are right and that others should accept them, without paying attention to evidence or other opinions)"
+    ]
+  },
+  {
+    "name": "nonstop",
+    "trans": [
+      "adj. continuous; unbroken 不停的；直达的"
+    ]
+  },
+  {
+    "name": "reverence",
+    "trans": [
+      "n./v. 尊敬 respect revere [rɪˈvɪr] vt. respect 尊敬"
+    ]
+  },
+  {
+    "name": "disingenuous",
+    "trans": [
+      "adj. 不真诚的(not sincere)；不坦率的（not candid）"
+    ]
+  },
+  {
+    "name": "replace",
+    "trans": [
+      "vt. take the place of; substitute; put back, return 取代；放回"
+    ]
+  },
+  {
+    "name": "nervous",
+    "trans": [
+      "adj. anxious; easily alarmed 紧张的；神经质的"
+    ]
+  },
+  {
+    "name": "consensus",
+    "trans": [
+      "adj. unanimity; agreement 共识"
+    ]
+  },
+  {
+    "name": "exhaustive",
+    "trans": [
+      "adj. complete; comprehensive 彻底的；全面的；详尽的"
+    ]
+  },
+  {
+    "name": "feature",
+    "trans": [
+      "vt. 以...为特色(have as a characteristic or feature)；由...担当主演(to give special prominence to)"
+    ]
+  },
+  {
+    "name": "rehearse",
+    "trans": [
+      "vt. prepare; practice; train; enumerate, list 排练；默记；历数"
+    ]
+  },
+  {
+    "name": "counterbalance",
+    "trans": [
+      "vt. offset; counteract; compensate for 抵消；对...起平衡作用"
+    ]
+  },
+  {
+    "name": "biased",
+    "trans": [
+      "adj. prejudiced; partial 有偏⻅的；不公平的"
+    ]
+  },
+  {
+    "name": "interdependent",
+    "trans": [
+      "adj. dependent upon one another 相互依赖的"
+    ]
+  },
+  {
+    "name": "genuine",
+    "trans": [
+      "adj. 真正的（authentic, real, pure）; 真诚的 （sincere）"
+    ]
+  },
+  {
+    "name": "ruminate",
+    "trans": [
+      "vi. contemplate; deliberate; chew over 沉思；反刍"
+    ]
+  },
+  {
+    "name": "intercede",
+    "trans": [
+      "vi. 交涉（intervene）；说情"
+    ]
+  },
+  {
+    "name": "refute",
+    "trans": [
+      "vt. 驳斥（rebut）"
+    ]
+  },
+  {
+    "name": "protractor",
+    "trans": [
+      "n. a person who delays 拖延者"
+    ]
+  },
+  {
+    "name": "paucity",
+    "trans": [
+      "n. scarcity; dearth; shortage 少量；不足；缺乏"
+    ]
+  },
+  {
+    "name": "assemble",
+    "trans": [
+      "vt. gather; get together; construct 收集；集合；召集；装配"
+    ]
+  },
+  {
+    "name": "observe",
+    "trans": [
+      "vt. follow; remark; watch carefully 遵守；评论；观察"
+    ]
+  },
+  {
+    "name": "unsympathetic",
+    "trans": [
+      "adj. uncaring; opposed to 不支持的；没有同情心的"
+    ]
+  },
+  {
+    "name": "apprise",
+    "trans": [
+      "vt. 通知；告知（inform)"
+    ]
+  },
+  {
+    "name": "pretentious",
+    "trans": [
+      "adj. affected; ostentatious; pompous 自命不凡的；做作的"
+    ]
+  },
+  {
+    "name": "provocative",
+    "trans": [
+      "adj. irritating, offensive; seductive 挑衅的；激怒的；刺激的"
+    ]
+  },
+  {
+    "name": "incongruous",
+    "trans": [
+      "adj. ill-matched; out of place; contradictory 不和谐的；格格不入的；前后不一致的"
+    ]
+  },
+  {
+    "name": "prioritize",
+    "trans": [
+      "vt. give priority to; put in order of priority 优先考虑；按优先顺序列出"
+    ]
+  },
+  {
+    "name": "invaluable",
+    "trans": [
+      "adj. precious, priceless 极为贵重的；无价的"
+    ]
+  },
+  {
+    "name": "impeachment",
+    "trans": [
+      "n. 弹劾(charging an important public figure with a serious crime)"
+    ]
+  },
+  {
+    "name": "invigorating",
+    "trans": [
+      "adj. refreshing; restorative 使人精神焕发的"
+    ]
+  },
+  {
+    "name": "immaculate",
+    "trans": [
+      "adj. flawless; clean and tidy 完美无瑕的；整洁的"
+    ]
+  },
+  {
+    "name": "ineffectual",
+    "trans": [
+      "adj. ineffective; futile 无效的；无能的"
+    ]
+  },
+  {
+    "name": "implicit",
+    "trans": [
+      "adj. implied; inherent; absolute 含蓄的；内在的；绝对的"
+    ]
+  },
+  {
+    "name": "indistinct",
+    "trans": [
+      "adj. unclear; obscure 不清晰的；模糊的"
+    ]
+  },
+  {
+    "name": "collaborator",
+    "trans": [
+      "n. partner; betrayer 合作者；通敌者"
+    ]
+  },
+  {
+    "name": "constant",
+    "trans": [
+      "adj. unceasing; unchanging; faithful 持续不断的；恒定的；忠实的"
+    ]
+  },
+  {
+    "name": "candor",
+    "trans": [
+      "n. frankness; honesty; truthfulness 坦率"
+    ]
+  },
+  {
+    "name": "fluctuation",
+    "trans": [
+      "n. variation; oscillation 波动"
+    ]
+  },
+  {
+    "name": "prudence",
+    "trans": [
+      "n. cautiousness; carefulness 审慎；谨慎小心"
+    ]
+  },
+  {
+    "name": "unyielding",
+    "trans": [
+      "adj. 不易弯曲的（rigid）；死板的（inflexible）；坚定的(resolute)"
+    ]
+  },
+  {
+    "name": "analogy",
+    "trans": [
+      "n. similarity 相似；类比，类推"
+    ]
+  },
+  {
+    "name": "inextricable",
+    "trans": [
+      "adj. inseparable 密不可分的；无法摆脱的"
+    ]
+  },
+  {
+    "name": "cynic",
+    "trans": [
+      "n. pessimist; skeptic; killjoy 愤世嫉俗者；悲观者"
+    ]
+  },
+  {
+    "name": "presage",
+    "trans": [
+      "n. omen, sign v. foretell 预示；预知"
+    ]
+  },
+  {
+    "name": "perpetuate",
+    "trans": [
+      "vt. keep alive; immortalize; commemorate 使永久存在；使不朽"
+    ]
+  },
+  {
+    "name": "exacerbate",
+    "trans": [
+      "vt. 加剧；激化 (aggravate, intensify)"
+    ]
+  },
+  {
+    "name": "publicity",
+    "trans": [
+      "n. media attention; advertising; promotion 宣传；曝光；媒体关注"
+    ]
+  },
+  {
+    "name": "heterogeneous",
+    "trans": [
+      "adj. mixed, miscellaneous 混杂的；由不同元素构成的"
+    ]
+  },
+  {
+    "name": "unassuming",
+    "trans": [
+      "adj. modest, self-effacing 谦逊低调的；不爱出⻛ 头的"
+    ]
+  },
+  {
+    "name": "tenuous",
+    "trans": [
+      "adj. slight; weak, unconvincing 稀薄的；微弱的；站不住脚的"
+    ]
+  },
+  {
+    "name": "comprehensive",
+    "trans": [
+      "adj. thorough; inclusive; exhaustive 全面的；综合性的"
+    ]
+  },
+  {
+    "name": "imprecise",
+    "trans": [
+      "adj. 不准确的（inexact）; 含糊的（vague）"
+    ]
+  },
+  {
+    "name": "imperative",
+    "trans": [
+      "adj. urgent, crucial; commanding 迫切的；必须服从的；命令式的 n. priority 紧迫之事；命令，规则"
+    ]
+  },
+  {
+    "name": "decisive",
+    "trans": [
+      "adj. resolute, firm; conclusive, final 果断的；决定性的"
+    ]
+  },
+  {
+    "name": "breadth",
+    "trans": [
+      "n. width 宽度；广度"
+    ]
+  },
+  {
+    "name": "apathy",
+    "trans": [
+      "n. 冷淡（indifference）；无感情"
+    ]
+  },
+  {
+    "name": "robust",
+    "trans": [
+      "adj. strong, healthy; uncompromising 强壮结实的；强劲的（经济）；坚定的；浓郁的"
+    ]
+  },
+  {
+    "name": "insular",
+    "trans": [
+      "adj. isolated; narrow-minded 与世隔绝的；岛屿的；狭隘保守的"
+    ]
+  },
+  {
+    "name": "extraneous",
+    "trans": [
+      "adj. external, outside; irrelevant 外部的；外来的；无关的"
+    ]
+  },
+  {
+    "name": "inexact",
+    "trans": [
+      "adj. inaccurate; incorrect 不精确的；不准确的"
+    ]
+  },
+  {
+    "name": "apprehension",
+    "trans": [
+      "n. anxiety, concern; understanding; arrest 担忧，挂念；逮捕；理解"
+    ]
+  },
+  {
+    "name": "devise",
+    "trans": [
+      "vt. create; invent 设计；发明"
+    ]
+  },
+  {
+    "name": "recollect",
+    "trans": [
+      "vt. 回忆起（recall)"
+    ]
+  },
+  {
+    "name": "overwhelm",
+    "trans": [
+      "vt. defeat; engulf; affect emotionally 压倒，摧垮；覆盖，淹没；使不知所措"
+    ]
+  },
+  {
+    "name": "intrinsic",
+    "trans": [
+      "adj. 本身固有的；本质的 (inherent, innate, congenital)"
+    ]
+  },
+  {
+    "name": "subordinate",
+    "trans": [
+      "adj. lower, inferior; less important 下级的；次要的；从属的"
+    ]
+  },
+  {
+    "name": "replicate",
+    "trans": [
+      "vt. reproduce, copy 复制"
+    ]
+  },
+  {
+    "name": "suppress",
+    "trans": [
+      "vt. quell, ban, prevent, inhibit 镇压；压制；封锁；阻止，抑制"
+    ]
+  },
+  {
+    "name": "imperfect",
+    "trans": [
+      "adj. flawed, faulty; incomplete 有缺陷的；不完全的"
+    ]
+  },
+  {
+    "name": "flatter",
+    "trans": [
+      "vt. compliment, praise; honor, gratify 奉承；美化；使感到满意"
+    ]
+  },
+  {
+    "name": "fabricate",
+    "trans": [
+      "vt. invent, fake; create, construct 伪造；生产；制造"
+    ]
+  },
+  {
+    "name": "bolster",
+    "trans": [
+      "vt. support; strengthen 支持，增强"
+    ]
+  },
+  {
+    "name": "particular",
+    "trans": [
+      "adj. specific; special; fussy, exacting 特指的；特别的；挑剔的 n. detail 细节；详细情况"
+    ]
+  },
+  {
+    "name": "plausible",
+    "trans": [
+      "adj. 貌似合理的（credible, conceivable）"
+    ]
+  },
+  {
+    "name": "petition",
+    "trans": [
+      "n. appeal; request 请愿书；请求 v. appeal to; implore 请求"
+    ]
+  },
+  {
+    "name": "straddle",
+    "trans": [
+      "vt. sit across 跨坐, 骑；be equivocal about 对...持骑墙态度（含糊其辞）"
+    ]
+  },
+  {
+    "name": "cliché",
+    "trans": [
+      "n. 陈词滥调（platitude; over-used phrase or idea）"
+    ]
+  },
+  {
+    "name": "subvert",
+    "trans": [
+      "vt. destabilize; overturn; bring down 颠覆；破坏"
+    ]
+  },
+  {
+    "name": "critique",
+    "trans": [
+      "n. 评论（analysis, evaluation）"
+    ]
+  },
+  {
+    "name": "soothe",
+    "trans": [
+      "vt. calm; ease, alleviate 抚慰，使平静；缓和，减轻"
+    ]
+  },
+  {
+    "name": "indifferent",
+    "trans": [
+      "adj. unconcerned; mediocre, ordinary 不关心的；不偏不倚的；一般的，平庸的"
+    ]
+  },
+  {
+    "name": "revolt",
+    "trans": [
+      "vt./n. rebel; protest; disgust 反抗，违抗；厌恶，反感"
+    ]
+  },
+  {
+    "name": "unmistakable",
+    "trans": [
+      "adj. unambiguous; distinct 清楚明白的；不会弄错的"
+    ]
+  },
+  {
+    "name": "infrequent",
+    "trans": [
+      "adj. rare 罕⻅的"
+    ]
+  },
+  {
+    "name": "impractical",
+    "trans": [
+      "adj. unworkable; unrealistic 不切实际的；无实践能力的，缺乏常识的"
+    ]
+  },
+  {
+    "name": "idealize",
+    "trans": [
+      "vt. romanticize; glamorize 将...理想化"
+    ]
+  },
+  {
+    "name": "consistent",
+    "trans": [
+      "adj. in harmony; logical; constant; uniform 前后一致的；相符的；不变的"
+    ]
+  },
+  {
+    "name": "deplete",
+    "trans": [
+      "vt. use up 耗尽"
+    ]
+  },
+  {
+    "name": "mature",
+    "trans": [
+      "adj. fully grown; sensible; adult 成熟的；稳重的；成年的"
+    ]
+  },
+  {
+    "name": "denigrate",
+    "trans": [
+      "vt. belittle; criticize unfairly 贬低；诋毁"
+    ]
+  },
+  {
+    "name": "nullify",
+    "trans": [
+      "vt. render ineffective 使无效；取消；废除"
+    ]
+  },
+  {
+    "name": "stymie",
+    "trans": [
+      "vt. impede, hamper, hinder 阻碍"
+    ]
+  },
+  {
+    "name": "compound",
+    "trans": [
+      "vt. worsen, aggravate 使加剧；使恶化"
+    ]
+  },
+  {
+    "name": "disparage",
+    "trans": [
+      "vt. belittle; undervalue 贬低；轻视"
+    ]
+  },
+  {
+    "name": "outstrip",
+    "trans": [
+      "vt. exceed; go faster than 超过"
+    ]
+  },
+  {
+    "name": "defunct",
+    "trans": [
+      "adj. disused; dead 不复存在的；已停业的；已死的"
+    ]
+  },
+  {
+    "name": "adept",
+    "trans": [
+      "adj. proficient, skillful, expert 熟练的；内行的"
+    ]
+  },
+  {
+    "name": "ubiquitous",
+    "trans": [
+      "adj. omnipresent; present everywhere 普遍存在的"
+    ]
+  },
+  {
+    "name": "disseminate",
+    "trans": [
+      "vt. spread 传播"
+    ]
+  },
+  {
+    "name": "implement",
+    "trans": [
+      "vt. carry out; put into practice 实施；执行"
+    ]
+  },
+  {
+    "name": "circumvent",
+    "trans": [
+      "vt. avoid; go around; outwit 规避；绕过；智胜"
+    ]
+  },
+  {
+    "name": "arcane",
+    "trans": [
+      "adj. incomprehensible; mysterious 晦涩难懂的；神秘的"
+    ]
+  },
+  {
+    "name": "place",
+    "trans": [
+      "v. estimate 估计；估值；rank 排位"
+    ]
+  },
+  {
+    "name": "conducive (to)",
+    "trans": [
+      "adj. helpful to; instrumental in 有助于...的；有利于...的"
+    ]
+  },
+  {
+    "name": "arduous",
+    "trans": [
+      "adj. onerous; taxing; laborious 费力的；艰辛的"
+    ]
+  },
+  {
+    "name": "contentious",
+    "trans": [
+      "adj. controversial; argumentative, disputatious 有争议的；好争论的"
+    ]
+  },
+  {
+    "name": "courteous",
+    "trans": [
+      "adj. polite, respectful, or considerate in manner 礼貌的；彬彬有礼的"
+    ]
+  },
+  {
+    "name": "behave",
+    "trans": [
+      "vi. act in a specified way; function 表现；运转"
+    ]
+  },
+  {
+    "name": "unprecedented",
+    "trans": [
+      "adj. never done or known before 史无前例的"
+    ]
+  },
+  {
+    "name": "concrete",
+    "trans": [
+      "adj. definite; specific; tangible 具体的；具象的"
+    ]
+  },
+  {
+    "name": "sharpen",
+    "trans": [
+      "vt. improve; hone; enhance 增强"
+    ]
+  },
+  {
+    "name": "vague",
+    "trans": [
+      "adj. indistinct; imprecise; unclear 模糊的；含糊的"
+    ]
+  },
+  {
+    "name": "hazy",
+    "trans": [
+      "adj. misty; cloudy; vague 朦胧的；模糊的"
+    ]
+  },
+  {
+    "name": "opaque",
+    "trans": [
+      "adj. not transparent; hard to understand 不透明的；难懂的"
+    ]
+  },
+  {
+    "name": "tally",
+    "trans": [
+      "n. record; account; total amount 账目；总数 vt. calculate; record 计算；记录"
+    ]
+  },
+  {
+    "name": "boom",
+    "trans": [
+      "n. increase; period of prosperity 暴涨；繁荣期"
+    ]
+  },
+  {
+    "name": "trigger",
+    "trans": [
+      "vt. cause to happen 引发"
+    ]
+  },
+  {
+    "name": "haphazard",
+    "trans": [
+      "adj. random; disorganized 偶然的；杂乱的"
+    ]
+  },
+  {
+    "name": "regard",
+    "trans": [
+      "n. consideration; esteem; respect, aspect 考虑；尊敬；方面 vt. consider; look at 看待；注视"
+    ]
+  },
+  {
+    "name": "efficacy",
+    "trans": [
+      "n. effectiveness 功效"
+    ]
+  },
+  {
+    "name": "reprieve",
+    "trans": [
+      "n. suspension of punishment 缓刑 vt. postpone someone's punishment 暂缓对...处刑"
+    ]
+  },
+  {
+    "name": "exorbitant",
+    "trans": [
+      "adj. unreasonably high 过高的"
+    ]
+  },
+  {
+    "name": "insurmountable",
+    "trans": [
+      "adj. insuperable; unconquerable 无法克服的；不能超越的"
+    ]
+  },
+  {
+    "name": "unwarranted",
+    "trans": [
+      "adj. unjustified; unauthorized 不合理的；未授权的"
+    ]
+  },
+  {
+    "name": "esteem",
+    "trans": [
+      "n. /v. respect 尊重"
+    ]
+  },
+  {
+    "name": "retain",
+    "trans": [
+      "vt. keep possession of; maintain; remember 保留；记住"
+    ]
+  },
+  {
+    "name": "prolong",
+    "trans": [
+      "vt. extend the duration of; extend in spatial length 延⻓（时间；⻓度）"
+    ]
+  },
+  {
+    "name": "credible",
+    "trans": [
+      "adj. plausible; reliable 可信的；可行的"
+    ]
+  },
+  {
+    "name": "assertive",
+    "trans": [
+      "adj. self-assured; confident; forceful 过于自信的"
+    ]
+  },
+  {
+    "name": "design",
+    "trans": [
+      "n. intention 意图"
+    ]
+  },
+  {
+    "name": "illuminate",
+    "trans": [
+      "vt. light up; clarify 照亮；阐明"
+    ]
+  },
+  {
+    "name": "substitute",
+    "trans": [
+      "vt. use in place of; replace 代替 n. alternative; replacement 代替者；替身"
+    ]
+  },
+  {
+    "name": "recommend",
+    "trans": [
+      "vt. advocate; endorse; advise 推荐；建议"
+    ]
+  },
+  {
+    "name": "tranquil",
+    "trans": [
+      "adj. calm 平静的"
+    ]
+  },
+  {
+    "name": "indication",
+    "trans": [
+      "n. sign; expression 迹象；表现"
+    ]
+  },
+  {
+    "name": "oddity",
+    "trans": [
+      "n. anomaly 罕⻅、怪异的事物"
+    ]
+  },
+  {
+    "name": "counterfactual",
+    "trans": [
+      "adj. contrary to fact; thinking about what did not happen 反事实的（比如与事实相反的条件假设）"
+    ]
+  },
+  {
+    "name": "evident",
+    "trans": [
+      "adj. obvious 明显的"
+    ]
+  },
+  {
+    "name": "proponent",
+    "trans": [
+      "n. advocate; supporter 倡导者；支持者"
+    ]
+  },
+  {
+    "name": "compulsory",
+    "trans": [
+      "adj. obligatory; mandatory; imperative 强制的；义务的"
+    ]
+  },
+  {
+    "name": "satirize",
+    "trans": [
+      "vt. mock; ridicule 讽刺"
+    ]
+  },
+  {
+    "name": "constrain",
+    "trans": [
+      "vt. limit; compel 限制；强迫"
+    ]
+  },
+  {
+    "name": "overreach",
+    "trans": [
+      "vi. reach too far; try to do more than is possible 不自量力"
+    ]
+  },
+  {
+    "name": "mock",
+    "trans": [
+      "vt. laugh at; parody 嘲笑；滑稽模仿 adj. simulated 模拟的；feigned 假装的"
+    ]
+  },
+  {
+    "name": "undermine",
+    "trans": [
+      "vt. subvert; weaken 暗中破坏；削弱...的基础"
+    ]
+  },
+  {
+    "name": "intense",
+    "trans": [
+      "adj. acute; extreme 强烈的；激烈的"
+    ]
+  },
+  {
+    "name": "associative",
+    "trans": [
+      "adj. based on mental connection 联想的"
+    ]
+  },
+  {
+    "name": "incident",
+    "trans": [
+      "n. event 事件"
+    ]
+  },
+  {
+    "name": "summation",
+    "trans": [
+      "n. adding things together; summary 累积；总结"
+    ]
+  },
+  {
+    "name": "exemplification",
+    "trans": [
+      "n. illustration 举例说明"
+    ]
+  },
+  {
+    "name": "possess",
+    "trans": [
+      "vt. own; obsess 拥有；迷住"
+    ]
+  },
+  {
+    "name": "relict",
+    "trans": [
+      "n. remains 残余物"
+    ]
+  },
+  {
+    "name": "illusory",
+    "trans": [
+      "adj. based on illusion 幻觉的；虚幻的"
+    ]
+  },
+  {
+    "name": "trace",
+    "trans": [
+      "vt. track down; find the source of; copy 追查；追溯；描摹"
+    ]
+  },
+  {
+    "name": "novel",
+    "trans": [
+      "adj. interestingly new or unusual 新颖的"
+    ]
+  },
+  {
+    "name": "contend",
+    "trans": [
+      "vi. compete, contest 斗争 vt. argue, assert 主张"
+    ]
+  },
+  {
+    "name": "critical",
+    "trans": [
+      "adj. criticizing; crucial 批评的；关键的"
+    ]
+  },
+  {
+    "name": "accessible",
+    "trans": [
+      "adj. easy to obtain or understand 易获得的；易懂的"
+    ]
+  },
+  {
+    "name": "desultory",
+    "trans": [
+      "adj. casual; irregular 随意的；散漫的；杂乱的"
+    ]
+  },
+  {
+    "name": "notional",
+    "trans": [
+      "adj. speculative; conjectural 概念上的；推测的"
+    ]
+  },
+  {
+    "name": "veritable",
+    "trans": [
+      "adj. literal; true 名副其实的；真正的"
+    ]
+  },
+  {
+    "name": "recalcitrant",
+    "trans": [
+      "adj. defiant; obstinately uncooperative 反抗的；桀骜不驯的"
+    ]
+  },
+  {
+    "name": "sanguine",
+    "trans": [
+      "adj. optimistic; hopeful 乐观的"
+    ]
+  },
+  {
+    "name": "misanthropic",
+    "trans": [
+      "adj. disliking humankind and avoiding human society 厌恶人类的；厌世的"
+    ]
+  },
+  {
+    "name": "magnitude",
+    "trans": [
+      "n. size; extent; importance 大小；强度；重要性"
+    ]
+  },
+  {
+    "name": "exhibition",
+    "trans": [
+      "n. display; show 展示"
+    ]
+  },
+  {
+    "name": "jointly",
+    "trans": [
+      "adv. together 共同地；联合地"
+    ]
+  },
+  {
+    "name": "disparity",
+    "trans": [
+      "n. difference; discrepancy; imbalance 悬殊的差异"
+    ]
+  },
+  {
+    "name": "demarcate",
+    "trans": [
+      "vt. distinguish; set the boundaries of 区分；标出界线"
+    ]
+  },
+  {
+    "name": "essential",
+    "trans": [
+      "adj. crucial; vital; indispensable 重要的；必不可少的"
+    ]
+  },
+  {
+    "name": "amass",
+    "trans": [
+      "vt. gather together; accumulate 积聚"
+    ]
+  },
+  {
+    "name": "concur with",
+    "trans": [
+      "agree with; coincide 同意；同时发生"
+    ]
+  },
+  {
+    "name": "skepticism",
+    "trans": [
+      "n. doubt 怀疑"
+    ]
+  },
+  {
+    "name": "earnest",
+    "trans": [
+      "adj. sincere; serious 认真的"
+    ]
+  },
+  {
+    "name": "inconspicuous",
+    "trans": [
+      "adj. unnoticed; obscure 不显眼的；低调的"
+    ]
+  },
+  {
+    "name": "presuppose",
+    "trans": [
+      "vt. presume; require as a precondition 假定；以...为前提"
+    ]
+  },
+  {
+    "name": "reconstitute",
+    "trans": [
+      "vt. reorganize; restore 改组；恢复"
+    ]
+  },
+  {
+    "name": "derive from",
+    "trans": [
+      "originate in 源自于"
+    ]
+  },
+  {
+    "name": "conflate",
+    "trans": [
+      "vt. combine 合并"
+    ]
+  },
+  {
+    "name": "discretion",
+    "trans": [
+      "n. circumspection; freedom to decide 谨慎；自行决定"
+    ]
+  },
+  {
+    "name": "ambiguity",
+    "trans": [
+      "n. obscurity; vagueness 含糊不清"
+    ]
+  },
+  {
+    "name": "trivial",
+    "trans": [
+      "adj. insignificant 不重要的；琐碎的"
+    ]
+  },
+  {
+    "name": "convention",
+    "trans": [
+      "n. custom; conference; agreement 习俗；大会；公约"
+    ]
+  },
+  {
+    "name": "acquire",
+    "trans": [
+      "vt. obtain; learn, develop 获得；习得"
+    ]
+  },
+  {
+    "name": "arbitrary",
+    "trans": [
+      "adj. whimsical, capricious, unpredictable; despotic, tyrannical 任性的，随心所欲的；独断的；专制的"
+    ]
+  },
+  {
+    "name": "continuity",
+    "trans": [
+      "n. consistent existence; progression 连续性；一连串"
+    ]
+  },
+  {
+    "name": "entice",
+    "trans": [
+      "vt. attract 引诱"
+    ]
+  },
+  {
+    "name": "forsake",
+    "trans": [
+      "vt. abandon; renounce; give up 抛弃；摒弃"
+    ]
+  },
+  {
+    "name": "permissible",
+    "trans": [
+      "adj. permitted; allowed 允许的；许可的"
+    ]
+  },
+  {
+    "name": "perceptible",
+    "trans": [
+      "adj. noticeable; perceivable 可感知的；可察觉的"
+    ]
+  },
+  {
+    "name": "prolific",
+    "trans": [
+      "adj. productive; plentiful 多产的；丰富的"
+    ]
+  },
+  {
+    "name": "superior",
+    "trans": [
+      "adj. better; higher in rank 更好的；上级的"
+    ]
+  },
+  {
+    "name": "prescribe",
+    "trans": [
+      "vt. recommend; stipulate 嘱咐；规定"
+    ]
+  },
+  {
+    "name": "concede",
+    "trans": [
+      "vt. admit; surrender 承认；让与"
+    ]
+  },
+  {
+    "name": "derivative",
+    "trans": [
+      "adj. imitative; unoriginal 衍生的；缺乏独创性的 n. byproduct; spin-off 衍生品"
+    ]
+  },
+  {
+    "name": "obviate",
+    "trans": [
+      "vt. remove; prevent 消除"
+    ]
+  },
+  {
+    "name": "innovate",
+    "trans": [
+      "vt. introduce; change 引进；革新"
+    ]
+  },
+  {
+    "name": "subtlety",
+    "trans": [
+      "n. delicacy; fineness; astuteness; ingenuity 微妙；细微；敏锐；精巧"
+    ]
+  },
+  {
+    "name": "fraudulent",
+    "trans": [
+      "adj. dishonest; deceptive 欺诈的"
+    ]
+  },
+  {
+    "name": "indoctrinate",
+    "trans": [
+      "vt. brainwash; inculcate 灌输（思想）"
+    ]
+  },
+  {
+    "name": "popular",
+    "trans": [
+      "adj. favored; nonspecialist; widespread; mass, general 受欢迎的；普通的；常⻅的；大众化的"
+    ]
+  },
+  {
+    "name": "validate",
+    "trans": [
+      "vt. prove; ratify; endorse 证实；使...生效；认可"
+    ]
+  },
+  {
+    "name": "reliable",
+    "trans": [
+      "adj. dependable; accurate 可靠的；准确的"
+    ]
+  },
+  {
+    "name": "feasible",
+    "trans": [
+      "adj. practicable; probable 可行的；可能的"
+    ]
+  },
+  {
+    "name": "underscore",
+    "trans": [
+      "v. underline; emphasize 给...画下划线；强调"
+    ]
+  },
+  {
+    "name": "consequence",
+    "trans": [
+      "n. result; importance 结果；重要性"
+    ]
+  },
+  {
+    "name": "clumsy",
+    "trans": [
+      "adj. awkward; careless; unrefined; unwieldy 笨拙的；欠考虑的；粗劣的；不便使用的"
+    ]
+  },
+  {
+    "name": "facetious",
+    "trans": [
+      "adj. flippant; frivolous 轻浮的，爱开玩笑的；不严肃的"
+    ]
+  },
+  {
+    "name": "dissolve",
+    "trans": [
+      "vt. disintegrate; disappear; disperse; cancel 解散；消失；溶解；解除"
+    ]
+  },
+  {
+    "name": "accelerate",
+    "trans": [
+      "vt. speed up; hasten 加快；使加速"
+    ]
+  },
+  {
+    "name": "thrive",
+    "trans": [
+      "v. flourish; prosper 繁荣；兴旺；茁壮成⻓"
+    ]
+  },
+  {
+    "name": "forestall",
+    "trans": [
+      "vt. prevent 防止; 预先阻止"
+    ]
+  },
+  {
+    "name": "belie",
+    "trans": [
+      "vt. disguise; show to be false 掩饰；证明是错的"
+    ]
+  },
+  {
+    "name": "overshadow",
+    "trans": [
+      "vt. eclipse; outshine 使...黯然失色"
+    ]
+  },
+  {
+    "name": "foretell",
+    "trans": [
+      "vt. predict; forecast; presage 预言"
+    ]
+  },
+  {
+    "name": "diaspora",
+    "trans": [
+      "n. dispersion or spread of a people; exiled people 大流散；背井离乡的人"
+    ]
+  },
+  {
+    "name": "rarely",
+    "trans": [
+      "adv. seldom; exceptionally 很少；难得；异乎寻常地"
+    ]
+  },
+  {
+    "name": "deceitful",
+    "trans": [
+      "adj. deceiving or misleading 欺诈的；不诚实的"
+    ]
+  },
+  {
+    "name": "dramatize",
+    "trans": [
+      "vt. exaggerate; present vividly; adapt 夸张；生动地表达；把...改编成戏剧"
+    ]
+  },
+  {
+    "name": "modest",
+    "trans": [
+      "adj. unassuming; moderate; humble 谦虚的；适中的；简朴的"
+    ]
+  },
+  {
+    "name": "mandatory",
+    "trans": [
+      "adj. compulsory; required by law 强制的；法定的"
+    ]
+  },
+  {
+    "name": "authentic",
+    "trans": [
+      "adj. genuine; reliable 真实可信的；非假冒的"
+    ]
+  },
+  {
+    "name": "enhance",
+    "trans": [
+      "vt. improve; increase 改善；提高"
+    ]
+  },
+  {
+    "name": "surpass",
+    "trans": [
+      "vt. go beyond; be better than 超出；胜过"
+    ]
+  },
+  {
+    "name": "defy",
+    "trans": [
+      "vt. disobey; challenge; resist 违抗；激某人做某事；使...落空"
+    ]
+  },
+  {
+    "name": "neglect",
+    "trans": [
+      "vt. ignore; fail to care for; underestimate 忽视；漏掉；不重视"
+    ]
+  },
+  {
+    "name": "anomalous",
+    "trans": [
+      "adj. abnormal; atypical 反常的"
+    ]
+  },
+  {
+    "name": "unfounded",
+    "trans": [
+      "adj. baseless; groundless; unsubstantiated 无根据的"
+    ]
+  },
+  {
+    "name": "inexplicable",
+    "trans": [
+      "adj. unable to be explained; unaccountable 无法解释的"
+    ]
+  },
+  {
+    "name": "amusing",
+    "trans": [
+      "adj. funny; comical 有趣的；好玩的"
+    ]
+  },
+  {
+    "name": "allocate",
+    "trans": [
+      "vt. allot; distribute 分配"
+    ]
+  },
+  {
+    "name": "bestow",
+    "trans": [
+      "vt. confer on; award to; grant 授予；给予"
+    ]
+  },
+  {
+    "name": "complex",
+    "trans": [
+      "adj. intricate; complicated 复杂的；难懂的 n. interconnected structure 综合体；建筑群"
+    ]
+  },
+  {
+    "name": "conceal",
+    "trans": [
+      "vt. hide 隐藏；隐瞒"
+    ]
+  },
+  {
+    "name": "confusion",
+    "trans": [
+      "n. bewilderment; chaos; embarrassment 困惑，不确定；混乱，混淆；窘迫"
+    ]
+  },
+  {
+    "name": "convince",
+    "trans": [
+      "vt. persuade; prevail on 说服；使...信服"
+    ]
+  },
+  {
+    "name": "debatable",
+    "trans": [
+      "adj. arguable; disputable 有争议的；有待商榷的"
+    ]
+  },
+  {
+    "name": "discredit",
+    "trans": [
+      "vt. damage the reputation of; prove false 败坏...的声誉；质疑，证明是假的或错的"
+    ]
+  },
+  {
+    "name": "disquiet",
+    "trans": [
+      "vt. agitate; disturb; perturb 使...不安"
+    ]
+  },
+  {
+    "name": "embarrass",
+    "trans": [
+      "vt. disconcert; mortify 使...尴尬"
+    ]
+  },
+  {
+    "name": "extend",
+    "trans": [
+      "vt. enlarge; prolong; expand; stretch 扩大；延 ⻓；扩展；伸展"
+    ]
+  },
+  {
+    "name": "immense",
+    "trans": [
+      "adj. huge; massive; enormous; gigantic; colossal 巨大的；无边无际的"
+    ]
+  },
+  {
+    "name": "indicative",
+    "trans": [
+      "adj. suggestive; symptomatic 表明...的"
+    ]
+  },
+  {
+    "name": "inexpiable",
+    "trans": [
+      "adj. irremediable; unpardonable; inexcusable 不可原谅的；无法抵偿的"
+    ]
+  },
+  {
+    "name": "inspiration",
+    "trans": [
+      "n. stimulus; muse; brilliant idea; inhalation 灵感；妙计；吸气"
+    ]
+  },
+  {
+    "name": "locate",
+    "trans": [
+      "vt. find; situate 找出...的准确位置；把...设置在"
+    ]
+  },
+  {
+    "name": "look forward to",
+    "trans": [
+      "await eagerly 盼望"
+    ]
+  },
+  {
+    "name": "opportune",
+    "trans": [
+      "adj. favorable; appropriate; auspicious; propitious 合适的；恰当的；适宜的"
+    ]
+  },
+  {
+    "name": "plentiful",
+    "trans": [
+      "adj. abundant 丰富的；充足的"
+    ]
+  },
+  {
+    "name": "popularize",
+    "trans": [
+      "adj. spread; make popular; make accessible 普及；使...受欢迎；使...通俗化"
+    ]
+  },
+  {
+    "name": "random",
+    "trans": [
+      "adj. involving equal chances for each item; arbitrary; haphazard 随机的；随意的"
+    ]
+  },
+  {
+    "name": "reception",
+    "trans": [
+      "n. receiving; welcoming; response 接待；欢迎；回应"
+    ]
+  },
+  {
+    "name": "reject",
+    "trans": [
+      "vt. refuse; decline; spurn; repudiate 拒绝"
+    ]
+  },
+  {
+    "name": "reveal",
+    "trans": [
+      "vt. divulge; disclose; show 披露；展现"
+    ]
+  },
+  {
+    "name": "simplified",
+    "trans": [
+      "adj. made simpler or easier 简化的；精简的"
+    ]
+  },
+  {
+    "name": "wrought",
+    "trans": [
+      "adj. worked; devised 制作(精良)的；锻造的"
+    ]
+  },
+  {
+    "name": "presumptuous",
+    "trans": [
+      "adj. arrogant; audacious; brazen 放肆的；傲慢的"
+    ]
+  },
+  {
+    "name": "proxy",
+    "trans": [
+      "n. agent; representative 代理人；代表"
+    ]
+  },
+  {
+    "name": "propagate",
+    "trans": [
+      "vt. breed; reproduce; spread 繁殖；传播"
+    ]
+  },
+  {
+    "name": "emissary",
+    "trans": [
+      "n. delegate; messenger; spy 密使；间谍"
+    ]
+  },
+  {
+    "name": "target",
+    "trans": [
+      "n. objective; aim; butt 目标；批评对象 vt. aim at; direct 瞄准；指向"
+    ]
+  },
+  {
+    "name": "applicable",
+    "trans": [
+      "adj. relevant or appropriate 适用的"
+    ]
+  },
+  {
+    "name": "habitable",
+    "trans": [
+      "adj. inhabitable; fit to live in 可居住的"
+    ]
+  },
+  {
+    "name": "mutable",
+    "trans": [
+      "adj. changeable; variable 可变的"
+    ]
+  },
+  {
+    "name": "fictitious",
+    "trans": [
+      "adj. false; imaginary; fictional 虚假的；虚构的"
+    ]
+  },
+  {
+    "name": "commend",
+    "trans": [
+      "vt. praise; recommend 称赞；推荐"
+    ]
+  },
+  {
+    "name": "conscientious",
+    "trans": [
+      "adj. diligent; rigorous 勤勉认真的；负责任的"
+    ]
+  },
+  {
+    "name": "harbinger",
+    "trans": [
+      "n. omen; sign; indicator 前兆；标志"
+    ]
+  },
+  {
+    "name": "secluded",
+    "trans": [
+      "adj. sheltered; private 僻静的；与世隔绝的"
+    ]
+  },
+  {
+    "name": "punitive",
+    "trans": [
+      "adj. inflicting punishment 惩罚性的；severe 苛刻的"
+    ]
+  },
+  {
+    "name": "perfunctory",
+    "trans": [
+      "adj. desultory; hasty; superficial; halfhearted; offhand 敷衍的；漫不经心的"
+    ]
+  },
+  {
+    "name": "utopian",
+    "trans": [
+      "adj. ideal; unrealistic 空想的；乌托邦的"
+    ]
+  },
+  {
+    "name": "redundancy",
+    "trans": [
+      "n. superfluity; excess; unnecessariness 过多；冗余"
+    ]
+  },
+  {
+    "name": "postulate",
+    "trans": [
+      "vt. put forward; posit; assume 提出；假定"
+    ]
+  },
+  {
+    "name": "appeal to",
+    "trans": [
+      "make a serious request 诉诸,请求; to persuade, to call on 呼吁; be attractive or interesting to 吸引"
+    ]
+  },
+  {
+    "name": "contribute to",
+    "trans": [
+      "give to charity; give one's views or writer articles for; be a factor in 捐献；提供；是导致...的原因之一"
+    ]
+  },
+  {
+    "name": "decouple",
+    "trans": [
+      "separate, disengage or dissociate from 分开；脱钩"
+    ]
+  },
+  {
+    "name": "mediate",
+    "trans": [
+      "vi. intervene, intercede 调解；斡旋 vt. resolve, settle; bring about (a solution) ; convey, relate 调停；解决；传递"
+    ]
+  },
+  {
+    "name": "optimistic",
+    "trans": [
+      "adj. hopeful and confident; sanguine 乐观的"
+    ]
+  },
+  {
+    "name": "amalgamate",
+    "trans": [
+      "v. combine, unite, merge, blend, mix, incorporate 合并；混合"
+    ]
+  },
+  {
+    "name": "dynamic",
+    "trans": [
+      "adj. energetic, active, lively 充满活力的；动态的 n.(dynamics) a process of change, growth, or activity 动态"
+    ]
+  },
+  {
+    "name": "consolidate",
+    "trans": [
+      "v. unite, merge; strengthen 整合；合并；巩固"
+    ]
+  },
+  {
+    "name": "predicate",
+    "trans": [
+      "vt. assert; base 断言；使基于"
+    ]
+  },
+  {
+    "name": "dispassionate",
+    "trans": [
+      "adj. impartial; unemotional 客观公正的；冷静的"
+    ]
+  },
+  {
+    "name": "material to",
+    "trans": [
+      "relevant to 与......有关的"
+    ]
+  },
+  {
+    "name": "impart",
+    "trans": [
+      "vt. communicate; bestow 传达，透露；给予"
+    ]
+  },
+  {
+    "name": "perception",
+    "trans": [
+      "n. awareness; insight; impression 感觉；认识；看法"
+    ]
+  },
+  {
+    "name": "rigor",
+    "trans": [
+      "n. severity, strictness, austerity; exactness 严格；严苛；严谨"
+    ]
+  },
+  {
+    "name": "visionary",
+    "trans": [
+      "adj. having foresight and imagination; illusory, utopian, unreal 有远⻅的；有想象力的；幻觉的；幻想的"
+    ]
+  },
+  {
+    "name": "offset",
+    "trans": [
+      "vt. counteract 抵消 n. counterbalance 抵消；补偿；平衡"
+    ]
+  },
+  {
+    "name": "peculiar",
+    "trans": [
+      "adj. odd, strange; exceptional, exclusive 古怪的；特别的，特有的"
+    ]
+  },
+  {
+    "name": "bypass",
+    "trans": [
+      "vt. circumvent, avoid 绕过；避开 n. an alternative route 旁路"
+    ]
+  },
+  {
+    "name": "authorize",
+    "trans": [
+      "vt. permit, sanction, allow, approve 批准；授权"
+    ]
+  },
+  {
+    "name": "nostalgic",
+    "trans": [
+      "adj. longing for a past time 怀旧的；思乡的"
+    ]
+  },
+  {
+    "name": "prank",
+    "trans": [
+      "n. a mischievous act, a practical joke 恶作剧；胡闹 vt. play a trick on; make fun of 捉弄"
+    ]
+  },
+  {
+    "name": "minimal",
+    "trans": [
+      "adj. of a minimum amount, negligible; characterized by simplicity 极少的；极简主义的"
+    ]
+  },
+  {
+    "name": "perturbation",
+    "trans": [
+      "n. disquiet; disturbance 不安；扰乱"
+    ]
+  },
+  {
+    "name": "inhibit",
+    "trans": [
+      "vt. hinder, restrain, prevent 抑制；禁止"
+    ]
+  },
+  {
+    "name": "enumerate",
+    "trans": [
+      "vt. list 列举"
+    ]
+  },
+  {
+    "name": "realize",
+    "trans": [
+      "vt. be aware of; fulfill, achieve 意识到；实现"
+    ]
+  },
+  {
+    "name": "overcome",
+    "trans": [
+      "vt. defeat; overwhelm 克服，战胜；压倒"
+    ]
+  },
+  {
+    "name": "attrition",
+    "trans": [
+      "n. wearing down, abrasion, gradual reduction 消耗；磨损"
+    ]
+  },
+  {
+    "name": "detrimental",
+    "trans": [
+      "adj. harmful 有害的"
+    ]
+  },
+  {
+    "name": "abate",
+    "trans": [
+      "v. become or make less intense （使）减退； （使）减弱"
+    ]
+  },
+  {
+    "name": "nonchalance",
+    "trans": [
+      "n. indifference; apathy 漠不关心；冷淡"
+    ]
+  },
+  {
+    "name": "invariable",
+    "trans": [
+      "adj. unvarying; consistent 不变的；始终如一的"
+    ]
+  },
+  {
+    "name": "emblematic",
+    "trans": [
+      "adj. symbolic; indicative 象征的"
+    ]
+  },
+  {
+    "name": "diminutive",
+    "trans": [
+      "adj. very small; tiny 极小的"
+    ]
+  },
+  {
+    "name": "dearth",
+    "trans": [
+      "n. lack, scarcity, shortage 缺乏；不足"
+    ]
+  },
+  {
+    "name": "aggregation",
+    "trans": [
+      "n. cluster, group, mass 集合体；聚集"
+    ]
+  },
+  {
+    "name": "dissonance",
+    "trans": [
+      "n. lack of agreement or harmony 不和谐；不一致"
+    ]
+  },
+  {
+    "name": "recur",
+    "trans": [
+      "v. occur again and again 重复出现"
+    ]
+  },
+  {
+    "name": "dissipate",
+    "trans": [
+      "v. vanish, disappear; waster, use up 消失；耗尽"
+    ]
+  },
+  {
+    "name": "terminate",
+    "trans": [
+      "v. to end; to make something end 终止；结束；解雇"
+    ]
+  },
+  {
+    "name": "steward",
+    "trans": [
+      "n. manager, attendent 管理员，管家，乘务员"
+    ]
+  },
+  {
+    "name": "apprentice",
+    "trans": [
+      "n.a young person who works for an employer for a fixed period of time in order to learn the particular skills needed in their job 学徒 v. to make somebody an apprentice 给...当学徒"
+    ]
+  },
+  {
+    "name": "cluster",
+    "trans": [
+      "n. bunch, clump, crowd 一群，一组 v. gather, concentrate 聚集"
+    ]
+  },
+  {
+    "name": "unravel",
+    "trans": [
+      "vt. disentangle; to resolve the intricacy, complexity, or obscurity of 解开；阐明；解决"
+    ]
+  },
+  {
+    "name": "decry",
+    "trans": [
+      "v. express strong disapproval of; condemn 公开谴责"
+    ]
+  },
+  {
+    "name": "alleviate",
+    "trans": [
+      "v. ease; to make something less severe 减轻；缓解"
+    ]
+  },
+  {
+    "name": "verifiable",
+    "trans": [
+      "adj. able to be checked or demonstrated to be true, accurate, or justified 可证实的"
+    ]
+  },
+  {
+    "name": "expedite",
+    "trans": [
+      "vt. accelerate; speed up; execute promptly 加快"
+    ]
+  },
+  {
+    "name": "solitary",
+    "trans": [
+      "adj.alone; preferring solitude 喜欢独处的"
+    ]
+  },
+  {
+    "name": "evade",
+    "trans": [
+      "v. avoid, elude 躲避；回避"
+    ]
+  },
+  {
+    "name": "expediency",
+    "trans": [
+      "n. the fact that an action is useful or necessary for a particular purpose, although it may not be fair or right 眼前利益；权宜之计"
+    ]
+  },
+  {
+    "name": "fecundity",
+    "trans": [
+      "n. ability to produce an abundance of offspring or new growth; fertility 多产；富饶；生殖力"
+    ]
+  },
+  {
+    "name": "substantial",
+    "trans": [
+      "adj. fairly large 可观的；显著的"
+    ]
+  },
+  {
+    "name": "descend",
+    "trans": [
+      "v. go down, fall, arrive 下降；突然到来"
+    ]
+  },
+  {
+    "name": "warrant",
+    "trans": [
+      "v. justify; to make something necessary or appropriate 证明...正当；给...提供正当理由 n. a legal document that gives the police authority to do something; an acceptable reason for doing something 授权；许可证"
+    ]
+  },
+  {
+    "name": "unbolt",
+    "trans": [
+      "vt. open (a door or window) by drawing back a bolt 拔去⻔闩，开⻔"
+    ]
+  },
+  {
+    "name": "infinitesimal",
+    "trans": [
+      "adj. extremely small 极小的"
+    ]
+  },
+  {
+    "name": "inestimable",
+    "trans": [
+      "adj. too great to calculate; huge 无法估量的"
+    ]
+  },
+  {
+    "name": "repository",
+    "trans": [
+      "n. storing place 存放处"
+    ]
+  },
+  {
+    "name": "obscure",
+    "trans": [
+      "adj. not important or well known; vague, hard to define 不为人知的；模糊的；难懂的 vt. conceal; make unclear and difficult to understand 遮掩；使......变得难懂"
+    ]
+  },
+  {
+    "name": "inertia",
+    "trans": [
+      "n. inactivity; tendency to remain unchanged 惰性；惯性"
+    ]
+  },
+  {
+    "name": "turnover",
+    "trans": [
+      "n. the rate at which employees leave a workforce and are replaced 人员流动率；人员更换率"
+    ]
+  },
+  {
+    "name": "considerable",
+    "trans": [
+      "adj. a lot of; substantial, sizable, appreciable 相当多的；有份量的"
+    ]
+  },
+  {
+    "name": "considerate",
+    "trans": [
+      "adj. thoughtful, sensitive 考虑周到的"
+    ]
+  },
+  {
+    "name": "coincidental",
+    "trans": [
+      "adj. happening at the same time; happening by chance 同时发生的；巧合的"
+    ]
+  },
+  {
+    "name": "install",
+    "trans": [
+      "vt. place or fix (equipment or machinery) in position; place (someone) in a new position of authority 安装；任命"
+    ]
+  },
+  {
+    "name": "wander",
+    "trans": [
+      "vi. move aimlessly; digress 游荡；偏离"
+    ]
+  },
+  {
+    "name": "attribute",
+    "trans": [
+      "vt. ascribe 归于；归因于 n. quality, property 属性"
+    ]
+  },
+  {
+    "name": "comparable",
+    "trans": [
+      "adj. equivalent, similar 比得上的；相似的"
+    ]
+  },
+  {
+    "name": "contain",
+    "trans": [
+      "vt. include, control, restrain 包含；控制；抑制"
+    ]
+  },
+  {
+    "name": "deliberate",
+    "trans": [
+      "adj. intentional, careful 有意的；深思熟虑的 v. reflect, consider 认真考虑"
+    ]
+  },
+  {
+    "name": "sympathetic",
+    "trans": [
+      "adj. compassionate; supportive 表示同情的；赞同的"
+    ]
+  },
+  {
+    "name": "necessitate",
+    "trans": [
+      "adj. make ... necessary 使...成为必要；需要"
+    ]
+  },
+  {
+    "name": "lambaste",
+    "trans": [
+      "vt. criticize harshly 痛批；激烈地批评"
+    ]
+  },
+  {
+    "name": "allude",
+    "trans": [
+      "vi. refer, hint at 暗指；影射"
+    ]
+  },
+  {
+    "name": "entrust",
+    "trans": [
+      "vt. assign the responsibility for doing something to (someone); put (something) into someone's care or protection 委托；托付"
+    ]
+  },
+  {
+    "name": "hamper",
+    "trans": [
+      "vt. hinder, impede 阻碍"
+    ]
+  },
+  {
+    "name": "immutable",
+    "trans": [
+      "adj. unable to be changed 不可改变的"
+    ]
+  },
+  {
+    "name": "tentative",
+    "trans": [
+      "adj. uncertain, hesitant, provisional, conjectural 试探性的；不确定的"
+    ]
+  },
+  {
+    "name": "innocuous",
+    "trans": [
+      "adj. harmless 无意冒犯的；无害的"
+    ]
+  },
+  {
+    "name": "profusion",
+    "trans": [
+      "n. a very large quantity of something; abundance 大量"
+    ]
+  },
+  {
+    "name": "verisimilitude",
+    "trans": [
+      "n. the quality of seeming to be true or real; authenticity 貌似真实；逼真"
+    ]
+  },
+  {
+    "name": "reciprocate",
+    "trans": [
+      "v. 1) to behave or feel towards somebody in the same way as they behave or feel towards you; 2) to move backwards and forwards in a straight line 回报；往复运动"
+    ]
+  },
+  {
+    "name": "annotate",
+    "trans": [
+      "v. to add notes to a book or text, giving explanations or comments 给...作注释"
+    ]
+  },
+  {
+    "name": "disengage",
+    "trans": [
+      "v. remove; separate; release 使脱离"
+    ]
+  },
+  {
+    "name": "foster",
+    "trans": [
+      "v. encourage, promote, nurture 培养；促进；养育"
+    ]
+  },
+  {
+    "name": "hinder",
+    "trans": [
+      "v. hamper; to make it difficult for somebody to do something or for something to happen 妨碍；阻挡"
+    ]
+  },
+  {
+    "name": "aggravate",
+    "trans": [
+      "v. to annoy or irritate somebody, especially deliberately; to make an illness or a bad or unpleasant situation worse 惹恼；使恶化 (exacerbate)；加剧(worsen)"
+    ]
+  },
+  {
+    "name": "adhere",
+    "trans": [
+      "v. to stick to something （～to）遵守；坚持"
+    ]
+  },
+  {
+    "name": "grapple",
+    "trans": [
+      "v. fight; struggle; seize, grab; tackle, confront, address, deal with 扭打；努力对付"
+    ]
+  },
+  {
+    "name": "premeditated",
+    "trans": [
+      "adj. (of a crime or bad action) planned in advance 有预谋的"
+    ]
+  },
+  {
+    "name": "rudimentary",
+    "trans": [
+      "adj. basic; not highly or fully developed 原始的；基本的；未完全发育的"
+    ]
+  },
+  {
+    "name": "surmise",
+    "trans": [
+      "n. guess, conjecture 猜测 v. to guess or suppose 猜测"
+    ]
+  },
+  {
+    "name": "contrive",
+    "trans": [
+      "v. to manage to do something despite difficulties 设法促成；出乎意料地做到"
+    ]
+  },
+  {
+    "name": "rebut",
+    "trans": [
+      "v. to say or prove that a statement or criticism is false; refute 反驳"
+    ]
+  },
+  {
+    "name": "improvise",
+    "trans": [
+      "v. create or perform spontaneously or without preparation 即兴创作；即兴表演"
+    ]
+  },
+  {
+    "name": "overt",
+    "trans": [
+      "adj. done or shown openly; plainly apparent 明显的；公然的"
+    ]
+  },
+  {
+    "name": "cordial",
+    "trans": [
+      "adj. strongly felt; intense; friendly 热忱的；诚恳的；兴奋的"
+    ]
+  },
+  {
+    "name": "inadvertent",
+    "trans": [
+      "adj. done by accident, without being intended 无意的；粗心的"
+    ]
+  },
+  {
+    "name": "antecedent",
+    "trans": [
+      "n. ancestor; a thing or event that existed before or logically precedes another 祖先；前身，前情"
+    ]
+  },
+  {
+    "name": "impending",
+    "trans": [
+      "adj. (of an event regarded as threatening or significant) about to happen; forthcoming 即将到来的"
+    ]
+  },
+  {
+    "name": "fragile",
+    "trans": [
+      "adj. easily broken or damaged 易碎的；脆弱的"
+    ]
+  },
+  {
+    "name": "sophisticated",
+    "trans": [
+      "adj. advanced and complicated; knowledgeable and tactful 复杂；精密的（技术）；成熟老练的；世故的"
+    ]
+  },
+  {
+    "name": "hoard",
+    "trans": [
+      "v. to collect and keep large amounts of food, money, etc., often secretly 收集；贮藏；囤积 n. a collection of money, food, valuable objects, etc. 贮藏处"
+    ]
+  },
+  {
+    "name": "permanent",
+    "trans": [
+      "adj. lasting or intended to last or remain unchanged indefinitely 永久的"
+    ]
+  },
+  {
+    "name": "prominent",
+    "trans": [
+      "adj. important; conspicuous 重要的；显眼的"
+    ]
+  },
+  {
+    "name": "sanction",
+    "trans": [
+      "n. explicit or official approval, permission, or ratification; the detriment, loss of reward, or coercive intervention annexed to a violation of a law as a means of enforcing the law 准许；处罚；制裁 vt. to make valid, to give effective or authoritative approval or consent to; to impose a sanction or penalty upon 准许；处罚，制裁"
+    ]
+  },
+  {
+    "name": "rationalize",
+    "trans": [
+      "v. attempt to explain or justify with logical, plausible reasons, even if these are not true or appropriate 通过强行解释将（不合理的事情）合理化"
+    ]
+  },
+  {
+    "name": "compliment",
+    "trans": [
+      "n./v. praise 赞扬"
+    ]
+  },
+  {
+    "name": "blemish",
+    "trans": [
+      "n. a small mark or flaw which spoils the appearance of something 污点 v. spoil the appearance or quality of 玷污"
+    ]
+  },
+  {
+    "name": "sketch",
+    "trans": [
+      "n. drawing, outline, description 素描；梗概 v. draw, describe 画速写"
+    ]
+  },
+  {
+    "name": "intriguing",
+    "trans": [
+      "adj. interesting 引起兴趣的"
+    ]
+  },
+  {
+    "name": "indulge",
+    "trans": [
+      "v. yield to, spoil, pamper 满足；纵容；溺爱"
+    ]
+  },
+  {
+    "name": "despise",
+    "trans": [
+      "v. look down on, loathe 鄙视；厌恶"
+    ]
+  },
+  {
+    "name": "moderate",
+    "trans": [
+      "adj. average in amount, intensity, quality, or degree 适度的；有节制的；温和的 v. make or become less extreme; restrain 节制；使和缓"
+    ]
+  },
+  {
+    "name": "insensible",
+    "trans": [
+      "adj. unaware of or indifferent to 无知觉的；无动于衷的"
+    ]
+  },
+  {
+    "name": "redress",
+    "trans": [
+      "vt. to correct something that is unfair or wrong 纠正；补偿；使...恢复平衡"
+    ]
+  },
+  {
+    "name": "transparent",
+    "trans": [
+      "adj. allowing light to pass through so that objects behind can be distinctly seen; easy to perceive or detect, open; obvious, apparent 透明的；坦白的；显而易⻅的"
+    ]
+  },
+  {
+    "name": "thoughtful",
+    "trans": [
+      "adj. showing careful consideration or attention 严肃认真的；考虑周到的"
+    ]
+  },
+  {
+    "name": "sincerity",
+    "trans": [
+      "n. the quality of being sincere; honesty of mind; freedom from hypocrisy 真实；诚挚"
+    ]
+  },
+  {
+    "name": "disastrous",
+    "trans": [
+      "adj. causing great damage 灾难性的"
+    ]
+  },
+  {
+    "name": "observant",
+    "trans": [
+      "adj. 1) good at noticing things around you, sharp- eyed; 2)careful to obey religious laws and customs 善于观察的；敏锐的；严格遵守的"
+    ]
+  },
+  {
+    "name": "relate",
+    "trans": [
+      "v. give an account of; narrate 讲述"
+    ]
+  },
+  {
+    "name": "accomodate",
+    "trans": [
+      "v. adapt to; provide lodging or space for 适应；为...提供住宿或便利"
+    ]
+  },
+  {
+    "name": "indecipherable",
+    "trans": [
+      "adj. (of writing or speech) impossible to read or understand 难懂的；难以破译的"
+    ]
+  },
+  {
+    "name": "ornamental",
+    "trans": [
+      "adj. decorative 装饰性的"
+    ]
+  },
+  {
+    "name": "mystify",
+    "trans": [
+      "v. bewilder, perplex 使困惑；使...神秘化"
+    ]
+  },
+  {
+    "name": "disorient",
+    "trans": [
+      "v. to make somebody unable to recognize where they are or where they should go; to make somebody feel confused 使迷失方向；使迷茫"
+    ]
+  },
+  {
+    "name": "proclaim",
+    "trans": [
+      "v. announce; indicate clearly 宣布；表明"
+    ]
+  },
+  {
+    "name": "recant",
+    "trans": [
+      "v. to say, often publicly, that you no longer have the same belief or opinion that you had before 宣布放弃；公开放弃"
+    ]
+  },
+  {
+    "name": "involuntarily",
+    "trans": [
+      "adv. suddenly, without you intending it or being able to control it 不由地主地；非自愿地"
+    ]
+  },
+  {
+    "name": "strenuous",
+    "trans": [
+      "adj. needing great effort and energy; arduous 繁重的；紧张的；费力的"
+    ]
+  },
+  {
+    "name": "pragmatic",
+    "trans": [
+      "adj. solving problems in a practical and sensible way rather than by having fixed ideas or theories; realistic 务实的；实用主义的"
+    ]
+  },
+  {
+    "name": "dormant",
+    "trans": [
+      "adj. temporarily inactive; not active or growing now but able to become active or to grow in the future 休眠的；潜在的；暂停活动的"
+    ]
+  },
+  {
+    "name": "legitimate",
+    "trans": [
+      "adj. legal; lawful; rightful; valid; sound; reasonable 合理的"
+    ]
+  },
+  {
+    "name": "impenetrable",
+    "trans": [
+      "adj. impossible to pass through or enter; impossible to understand 难以进入的；难以理解的"
+    ]
+  },
+  {
+    "name": "compelling",
+    "trans": [
+      "adj. powerful, irresistible, convincing, persuasive 吸引人的；可信的；强有力的"
+    ]
+  },
+  {
+    "name": "disconcerting",
+    "trans": [
+      "adj. making you feel worried, confused or embarrassed 令人不安的"
+    ]
+  },
+  {
+    "name": "imperceptible",
+    "trans": [
+      "adj. very small and therefore unable to be seen or felt 难以察觉的"
+    ]
+  },
+  {
+    "name": "speculate",
+    "trans": [
+      "v. 1) form a theory or conjecture about a subject without firm evidence; 2) invest in stocks, property, or other ventures in the hope of gain but with the risk of loss 猜测；投机"
+    ]
+  },
+  {
+    "name": "establish",
+    "trans": [
+      "v. 1)set up; 2) to discover or prove the facts of a situation; 3) to make people accept a belief, claim, custom etc. 建立；证实；使...被接受"
+    ]
+  },
+  {
+    "name": "retaliate",
+    "trans": [
+      "v. to do something harmful to somebody because they have harmed you first; revenge 报复；还击"
+    ]
+  },
+  {
+    "name": "deviate",
+    "trans": [
+      "v. to be different from something; to do something in a different way from what is usual or expected 偏离；背离"
+    ]
+  },
+  {
+    "name": "predetermined",
+    "trans": [
+      "adj. established or decided in advance 提前决定好的"
+    ]
+  },
+  {
+    "name": "operative",
+    "trans": [
+      "adj. functioning or having effect 有效的；运行着的"
+    ]
+  },
+  {
+    "name": "latent",
+    "trans": [
+      "adj. existing, but not yet clear, active or well developed 潜在的"
+    ]
+  },
+  {
+    "name": "unobtrusive",
+    "trans": [
+      "adj. inconspicuous 不引人注目的"
+    ]
+  },
+  {
+    "name": "approximate",
+    "trans": [
+      "adj. almost correct or accurate, but not completely so 近似的；大约的"
+    ]
+  },
+  {
+    "name": "peripheral",
+    "trans": [
+      "adj. 1) connected with the outer edge of a particular area; 2) not as important as the main aim, part, etc. of something 外围的；次要的"
+    ]
+  },
+  {
+    "name": "delegate",
+    "trans": [
+      "v. to give part of your work, power or authority to somebody in a lower position than you 委托；选派 n. a person who is chosen or elected to represent the views of a group of people and vote and make decisions for them 代表"
+    ]
+  },
+  {
+    "name": "renounce",
+    "trans": [
+      "v. give up; disown; to state publicly that you no longer have a particular belief or that you will no longer behave in a particular way 宣布放弃；退出"
+    ]
+  },
+  {
+    "name": "offhand",
+    "trans": [
+      "adj./adv. not showing much interest in somebody/something in a way that is rude or upsets somebody 漫不经心的；冷淡的"
+    ]
+  },
+  {
+    "name": "persistent",
+    "trans": [
+      "adj. continuing firmly or obstinately in an opinion or course of action in spite of difficulty or opposition 坚持不懈的；持续存在的"
+    ]
+  },
+  {
+    "name": "indisputable",
+    "trans": [
+      "adj. unquestionable, beyond question, incontrovertible, incontestable 没有争议的；不容置疑的"
+    ]
+  },
+  {
+    "name": "rival",
+    "trans": [
+      "n. opponent 对手 v. be or seem to be equal or comparable to 与...匹敌；与...竞争"
+    ]
+  },
+  {
+    "name": "replenish",
+    "trans": [
+      "v. fill (something) up again; restore 再装满；补充"
+    ]
+  },
+  {
+    "name": "synchronize",
+    "trans": [
+      "v. cause to occur or operate at the same time or rate 使同步"
+    ]
+  },
+  {
+    "name": "hibernation",
+    "trans": [
+      "n. a state like deep sleep in which some animals spend the winter 冬眠"
+    ]
+  },
+  {
+    "name": "succumb",
+    "trans": [
+      "v. fail to resist pressure, temptation, or some other negative force; die from the effect of a disease or injury （～ to）屈服于；被...压垮或杀死"
+    ]
+  },
+  {
+    "name": "diverge",
+    "trans": [
+      "v. to separate and go in different directions; become different from what is expected, planned, etc. 分叉；偏离；相异"
+    ]
+  },
+  {
+    "name": "intersect",
+    "trans": [
+      "v. divide (something) by passing or lying across it 交叉；相交"
+    ]
+  },
+  {
+    "name": "complementary",
+    "trans": [
+      "two people or things that are complementary are different but together form a useful or attractive combination of skills, qualities or physical features 互补的"
+    ]
+  },
+  {
+    "name": "advance",
+    "trans": [
+      "vt. propose; to bring forward for notice, consideration, or acceptance; to raise to a higher rank; increase 提出; 提升"
+    ]
+  },
+  {
+    "name": "objective",
+    "trans": [
+      "adj. impartial, unbiased 客观的 n. aim 目标"
+    ]
+  },
+  {
+    "name": "equalize",
+    "trans": [
+      "v. make the same or make uniform 使...相等、平等或均等"
+    ]
+  },
+  {
+    "name": "abandon",
+    "trans": [
+      "vt. desert, give up, renounce, relinquish 放弃"
+    ]
+  },
+  {
+    "name": "irresolvable",
+    "trans": [
+      "adj. impossible to solve or settle 无法解决的"
+    ]
+  },
+  {
+    "name": "elucidate",
+    "trans": [
+      "vt. to clarify by explanation or analysis 阐明"
+    ]
+  },
+  {
+    "name": "punctuate",
+    "trans": [
+      "vt. to break into or interrupt at intervals; emphasize, accentuate; to mark with punctuation marks 不时打断；强调；加标点"
+    ]
+  },
+  {
+    "name": "distill",
+    "trans": [
+      "v. extract by heating 蒸馏；提取"
+    ]
+  },
+  {
+    "name": "recapitulate",
+    "trans": [
+      "v. summarize and state again the main points of 总结"
+    ]
+  },
+  {
+    "name": "transcend",
+    "trans": [
+      "v. go beyond; surpass 超越"
+    ]
+  },
+  {
+    "name": "refurbish",
+    "trans": [
+      "v. renovate and redecorate 翻新；整修"
+    ]
+  },
+  {
+    "name": "detest",
+    "trans": [
+      "v. dislike intensely 厌恶"
+    ]
+  },
+  {
+    "name": "curtail",
+    "trans": [
+      "vt. to make less by or as if by cutting off or away some part 限制；减少"
+    ]
+  },
+  {
+    "name": "fusion",
+    "trans": [
+      "n. blending, merging 融合"
+    ]
+  },
+  {
+    "name": "dismissal",
+    "trans": [
+      "n. rejection, repudiation 驳回；拒绝；不予考虑"
+    ]
+  },
+  {
+    "name": "offend",
+    "trans": [
+      "v. hurt, displease 伤害；冒犯；触怒"
+    ]
+  },
+  {
+    "name": "timeworn",
+    "trans": [
+      "adj. old, weathered, clichéd 老旧的；陈词滥调的"
+    ]
+  },
+  {
+    "name": "impede",
+    "trans": [
+      "v. hinder, obstruct, hamper, prevent; delay 阻碍"
+    ]
+  },
+  {
+    "name": "delicate",
+    "trans": [
+      "adj. easily damaged or broken, fragile; (of a person) not strong and easily becoming ill; small and having a beautiful shape or appearance 精美的；易碎的；娇弱的"
+    ]
+  },
+  {
+    "name": "habitual",
+    "trans": [
+      "adj. done constantly or as a habit 通常的；习惯性的"
+    ]
+  },
+  {
+    "name": "inevitable",
+    "trans": [
+      "adj. unavoidable 不可避免的"
+    ]
+  },
+  {
+    "name": "inviting",
+    "trans": [
+      "adj. offering the promise of an attractive or enjoyable experience 诱人的"
+    ]
+  },
+  {
+    "name": "abrupt",
+    "trans": [
+      "adj. sudden 突然的"
+    ]
+  },
+  {
+    "name": "voluntary",
+    "trans": [
+      "adj. of one's own free will; not imposed; unpaid 自愿的；无偿的"
+    ]
+  },
+  {
+    "name": "tender",
+    "trans": [
+      "adj. expressing soft emotions; considerate; gentle 温柔的"
+    ]
+  },
+  {
+    "name": "obsolete",
+    "trans": [
+      "adj. out of date; no longer used because something new has been invented 废弃的；过时的"
+    ]
+  },
+  {
+    "name": "excessive",
+    "trans": [
+      "adj. more than is necessary, normal, or desirable; immoderate 过度的"
+    ]
+  },
+  {
+    "name": "revelation",
+    "trans": [
+      "n. making known; truth, fact 披露；真相，启示"
+    ]
+  },
+  {
+    "name": "brisk",
+    "trans": [
+      "adj. energetic, efficient, cold and dry 轻快的；干练的；干冷的"
+    ]
+  },
+  {
+    "name": "calibration",
+    "trans": [
+      "n. adjusting 校准"
+    ]
+  },
+  {
+    "name": "incentive",
+    "trans": [
+      "n. stimulus; inducement, encouragement; a reduction in the amount of money that has to be paid adopted to encourage somebody to do something 刺激；奖励；（税费）优惠"
+    ]
+  },
+  {
+    "name": "equivalent",
+    "trans": [
+      "adj. equal in value, amount, meaning, importance, etc. 相等的 n. a thing, amount, word, etc. that is equal in value, meaning or purpose 对等的人或物"
+    ]
+  },
+  {
+    "name": "applaud",
+    "trans": [
+      "v. clap, approve, praise 鼓掌；称赞"
+    ]
+  },
+  {
+    "name": "oblivious",
+    "trans": [
+      "adj. unconscious; unaware 未察觉的；未意识到...的"
+    ]
+  },
+  {
+    "name": "unalterable",
+    "trans": [
+      "adj. that cannot be altered 无法改变的"
+    ]
+  },
+  {
+    "name": "blend",
+    "trans": [
+      "v. mix, merge 混合；融合"
+    ]
+  },
+  {
+    "name": "inactive",
+    "trans": [
+      "adj. not active, not working, dormant 不活动的；闲置的；休眠的"
+    ]
+  },
+  {
+    "name": "reckless",
+    "trans": [
+      "adj. showing a lack of care about danger and the possible results of your actions; rash 鲁莽的，不顾后果的"
+    ]
+  },
+  {
+    "name": "nonsensical",
+    "trans": [
+      "adj. ridiculously impractical or ill-advised; illogical 荒谬的；无意义的"
+    ]
+  },
+  {
+    "name": "contrivance",
+    "trans": [
+      "n. device, scheme 设计发明；计谋手段"
+    ]
+  },
+  {
+    "name": "adjunct",
+    "trans": [
+      "n. addition, assistant 附属物；助手"
+    ]
+  },
+  {
+    "name": "aberration",
+    "trans": [
+      "n. a departure from what is normal, usual, or expected 反常；偏离"
+    ]
+  },
+  {
+    "name": "overhear",
+    "trans": [
+      "v. accidentally hear 无意中听到"
+    ]
+  },
+  {
+    "name": "extort",
+    "trans": [
+      "v. obtain (something) by force, threats, or other unfair means 敲诈；勒索"
+    ]
+  },
+  {
+    "name": "impugn",
+    "trans": [
+      "v. call into question; dispute the truth, validity, or honesty of 质疑；责难"
+    ]
+  },
+  {
+    "name": "lighthearted",
+    "trans": [
+      "adj. intended to be fun rather than too serious; cheerful and without problems 无忧无虑的；轻松愉悦的"
+    ]
+  },
+  {
+    "name": "impressive",
+    "trans": [
+      "adj. evoking admiration through size, quality, or skill; grand, imposing, or awesome 令人印象深刻的；显著的；令人赞许的"
+    ]
+  },
+  {
+    "name": "obstruct",
+    "trans": [
+      "v. block, hinder 阻碍"
+    ]
+  },
+  {
+    "name": "contract",
+    "trans": [
+      "v. 1) to become or make less or smaller; 2) to make a legal agreement with somebody for them to work for you or provide you with a service；3) to get an illness 收缩；减少；订立合同；感染"
+    ]
+  },
+  {
+    "name": "reserve",
+    "trans": [
+      "n. a lack of warmth or openness in manner or expression; a supply of a commodity or fund not needed for immediate use but available if required 矜持；内敛；储备"
+    ]
+  },
+  {
+    "name": "contingent",
+    "trans": [
+      "depending (on) 依...而定的；取决于..."
+    ]
+  },
+  {
+    "name": "obligate",
+    "trans": [
+      "v. require or compel (someone) to undertake a legal or moral duty 迫使...去做"
+    ]
+  },
+  {
+    "name": "explicable",
+    "trans": [
+      "adj. able to be accounted for or understood 可解释的；合乎情理的"
+    ]
+  },
+  {
+    "name": "intangible",
+    "trans": [
+      "adj. unable to be touched; not having physical presence 无形的；难以确定的"
+    ]
+  },
+  {
+    "name": "deference",
+    "trans": [
+      "n. polite submission and respect 恭敬；遵从"
+    ]
+  },
+  {
+    "name": "unflattering",
+    "trans": [
+      "adj. unfavorable, unattractive 不客气的；难看的"
+    ]
+  },
+  {
+    "name": "implausible",
+    "trans": [
+      "adj. (of an argument or statement) not seeming reasonable or probable; failing to convince 不合情理的；不可能的"
+    ]
+  },
+  {
+    "name": "distinctive",
+    "trans": [
+      "adj. characteristic of one person or thing, and so serving to distinguish it from others 独特的"
+    ]
+  },
+  {
+    "name": "cherish",
+    "trans": [
+      "v. protect and care for lovingly 珍视"
+    ]
+  },
+  {
+    "name": "testify",
+    "trans": [
+      "v. provide evidence for 证明；证实"
+    ]
+  },
+  {
+    "name": "shrewd",
+    "trans": [
+      "adj. having sharp powers of judgement; astute 精明的"
+    ]
+  },
+  {
+    "name": "startle",
+    "trans": [
+      "v. to surprise, shock, or frighten 使吃惊"
+    ]
+  },
+  {
+    "name": "vigilance",
+    "trans": [
+      "n. keeping careful watch for possible danger or difficulties 警觉"
+    ]
+  },
+  {
+    "name": "discard",
+    "trans": [
+      "v. get rid of, dispose of; abandon 丢弃；放弃；抛弃"
+    ]
+  },
+  {
+    "name": "aesthetic",
+    "trans": [
+      "adj. concerned with beauty or the appreciation of beauty 美学的"
+    ]
+  },
+  {
+    "name": "favorable",
+    "trans": [
+      "adj. positive and showing your good opinion of somebody/something 有利的；赞同的"
+    ]
+  },
+  {
+    "name": "analogical",
+    "trans": [
+      "adj. of analogy; working by means of analogy 类似的；类推的"
+    ]
+  },
+  {
+    "name": "diminish",
+    "trans": [
+      "v. to become or make something become smaller, weaker, etc.; to make somebody/ something seem less important than they really are 减少；削弱；缩小"
+    ]
+  },
+  {
+    "name": "humble",
+    "trans": [
+      "adj. modest, unassuming, respectful, lowly 谦虚的；谦恭的；卑下的"
+    ]
+  },
+  {
+    "name": "unrivaled",
+    "trans": [
+      "adj. better or greater than any other 无敌的；无与伦比的"
+    ]
+  },
+  {
+    "name": "subside",
+    "trans": [
+      "v. diminish, become less intense, violent, or severe 减弱；消失"
+    ]
+  },
+  {
+    "name": "rejuvenate",
+    "trans": [
+      "v. give new energy or vigour to; revitalize 使...年轻；使...更有活力"
+    ]
+  },
+  {
+    "name": "converge",
+    "trans": [
+      "v. come together; meet at a point 汇聚；相交；趋于一致"
+    ]
+  },
+  {
+    "name": "resolve",
+    "trans": [
+      "v. v. 1) to find an acceptable solution to a problem or difficulty; 2) to make a definite decision to do something 决定；解决 n. a determined desire to achieve something 决定；决心"
+    ]
+  },
+  {
+    "name": "selective",
+    "trans": [
+      "adj. based on selection; discriminate, tending to choose carefully 有选择性的；精挑细选的"
+    ]
+  },
+  {
+    "name": "ceremonious",
+    "trans": [
+      "adj. relating or appropriate to grand and formal occasions; excessively polite 隆重的；彬彬有礼的"
+    ]
+  },
+  {
+    "name": "retroactive",
+    "trans": [
+      "adj. applying to past 溯及以往的；对过去的事情生效的"
+    ]
+  },
+  {
+    "name": "enroll",
+    "trans": [
+      "v. to officially join a course, school, etc. 登记；参加"
+    ]
+  },
+  {
+    "name": "contemplate",
+    "trans": [
+      "v. think deeply about, consider; look at somebody/something in a careful way for a long time 深思；仔细考虑；注视"
+    ]
+  },
+  {
+    "name": "solidify",
+    "trans": [
+      "v. make stronger; reinforce 巩固"
+    ]
+  },
+  {
+    "name": "extricate",
+    "trans": [
+      "v. free (someone or something) from a constraint or difficulty 使...脱离或摆脱"
+    ]
+  },
+  {
+    "name": "dwindle",
+    "trans": [
+      "v. diminish gradually in size, amount, or strength 逐渐变小或减少；逐渐消失"
+    ]
+  },
+  {
+    "name": "shallow",
+    "trans": [
+      "adj. not deep, superficial 浅的；肤浅的"
+    ]
+  },
+  {
+    "name": "depict",
+    "trans": [
+      "v. to describe something in words, or give an impression of something in words or with a picture 描绘"
+    ]
+  },
+  {
+    "name": "envision",
+    "trans": [
+      "v. imagine as a future possibility; visualize 想象"
+    ]
+  },
+  {
+    "name": "melodic",
+    "trans": [
+      "adj. pleasant-sounding 悦耳的"
+    ]
+  },
+  {
+    "name": "fortitude",
+    "trans": [
+      "n. toughness of spirit, stamina, endurance, forbearance 坚忍"
+    ]
+  },
+  {
+    "name": "indolence",
+    "trans": [
+      "n. avoidance of activity or exertion; laziness 懒惰"
+    ]
+  },
+  {
+    "name": "honor",
+    "trans": [
+      "v. show respect; give award 尊重，纪念；给...荣誉"
+    ]
+  },
+  {
+    "name": "coordinate",
+    "trans": [
+      "v. to make different parts work well together 协调 n. number specifying position 坐标"
+    ]
+  },
+  {
+    "name": "universal",
+    "trans": [
+      "adj. general, applicable in all cases; ubiquitous, omnipresent 普遍的；通用的；无处不在的"
+    ]
+  },
+  {
+    "name": "elaborate",
+    "trans": [
+      "adj. complicated; ornate, adorned 复杂的；精心制作的 v. expand on 详细阐述"
+    ]
+  },
+  {
+    "name": "discrepancy",
+    "trans": [
+      "n. difference; inconsistency 差异；不一致"
+    ]
+  },
+  {
+    "name": "proclamation",
+    "trans": [
+      "n. public announcement 宣布；声明"
+    ]
+  },
+  {
+    "name": "recurrence",
+    "trans": [
+      "n. happening again 重现；再次发生"
+    ]
+  },
+  {
+    "name": "dissociate",
+    "trans": [
+      "v. to consider as separate and not related 使分离；分离"
+    ]
+  },
+  {
+    "name": "collude",
+    "trans": [
+      "v. conspire; to work together secretly or illegally in order to trick other people 密谋；共谋"
+    ]
+  },
+  {
+    "name": "attest",
+    "trans": [
+      "v. confirm, prove, verify 证实"
+    ]
+  },
+  {
+    "name": "safeguard",
+    "trans": [
+      "n. protective measure 保护措施 v. keep ... safe 保护"
+    ]
+  },
+  {
+    "name": "epitome",
+    "trans": [
+      "n.a perfect example of something; embodiment 典型；化身；缩影"
+    ]
+  },
+  {
+    "name": "circumspection",
+    "trans": [
+      "n. caution; being careful not to take risks 谨慎"
+    ]
+  },
+  {
+    "name": "replicable",
+    "trans": [
+      "adj. that can be copied exactly 可复制的"
+    ]
+  },
+  {
+    "name": "self-serving",
+    "trans": [
+      "adj. selfish; serving one's own interests often in disregard of the truth or the interests of others 自私自利的"
+    ]
+  },
+  {
+    "name": "grudging",
+    "trans": [
+      "adj. reluctant in giving or spending; unwilling; stingy 不情愿的；勉强的；吝啬的"
+    ]
+  },
+  {
+    "name": "unfailingly",
+    "trans": [
+      "adv. at all times; invariably 一直；总是"
+    ]
+  },
+  {
+    "name": "optional",
+    "trans": [
+      "adj. left to individual choice 可选择的；非强制的"
+    ]
+  },
+  {
+    "name": "outmoded",
+    "trans": [
+      "adj. no longer fashionable or useful 过时的"
+    ]
+  },
+  {
+    "name": "reciprocal",
+    "trans": [
+      "adj. giving in return; mutual 互惠的；相互的"
+    ]
+  },
+  {
+    "name": "invoke",
+    "trans": [
+      "vt. cite; call up; call upon 援引；调用；唤起"
+    ]
+  },
+  {
+    "name": "abolish",
+    "trans": [
+      "vt. terminate; cancel 废除"
+    ]
+  },
+  {
+    "name": "pervade",
+    "trans": [
+      "v. spread or diffuse through 弥漫；遍及"
+    ]
+  },
+  {
+    "name": "abridge",
+    "trans": [
+      "v. shorten; cut short 删减；限制"
+    ]
+  },
+  {
+    "name": "supersede",
+    "trans": [
+      "v. to take the place of something/somebody that is considered to be old-fashioned or no longer the best available 取代"
+    ]
+  },
+  {
+    "name": "forbear",
+    "trans": [
+      "v. refrain from; resist doing 克制；忍住 n. ancestor 祖先"
+    ]
+  },
+  {
+    "name": "indices",
+    "trans": [
+      "n. index（索引、指数）的复数形式"
+    ]
+  },
+  {
+    "name": "quintessential",
+    "trans": [
+      "adj. representing the perfect example of something 精髓的；典型的"
+    ]
+  },
+  {
+    "name": "embellish",
+    "trans": [
+      "vt. to make something more beautiful by adding decoration to it; to make a story more interesting by adding details that are not always true 装饰；润色；渲染"
+    ]
+  },
+  {
+    "name": "compose",
+    "trans": [
+      "v. write (music or literary work); clam, make quiet 创作；使安静"
+    ]
+  },
+  {
+    "name": "utility",
+    "trans": [
+      "n. usefulness; something useful 实用；用品"
+    ]
+  },
+  {
+    "name": "frailty",
+    "trans": [
+      "n. weakness; character flaw 脆弱；弱点"
+    ]
+  },
+  {
+    "name": "laud",
+    "trans": [
+      "v. praise, glorify 赞美"
+    ]
+  },
+  {
+    "name": "comprehensible",
+    "trans": [
+      "adj. intelligible 可理解的；易懂的"
+    ]
+  },
+  {
+    "name": "redeemable",
+    "trans": [
+      "adj. able to be corrected or improved 可补救的； able to be exchanged for cash可赎回的"
+    ]
+  },
+  {
+    "name": "subdue",
+    "trans": [
+      "v. conquer, repress, soften 征服；抑制"
+    ]
+  },
+  {
+    "name": "analogous",
+    "trans": [
+      "adj. similar, equivalent 相似的；可比的"
+    ]
+  },
+  {
+    "name": "tangential",
+    "trans": [
+      "adj. with only slight relevance 间接相关的，沾边的"
+    ]
+  },
+  {
+    "name": "integral",
+    "trans": [
+      "adj. necessary, complete 不可或缺的；完整的"
+    ]
+  },
+  {
+    "name": "subsequent",
+    "trans": [
+      "adj. following, later 随后的"
+    ]
+  },
+  {
+    "name": "wear out",
+    "trans": [
+      "tire out, exhaust, use heavily 耗尽，使筋疲力尽"
+    ]
+  },
+  {
+    "name": "fuse",
+    "trans": [
+      "v. blend, unite, join together 融合；结合"
+    ]
+  },
+  {
+    "name": "straightforward",
+    "trans": [
+      "adj. frank, easy, direct, distinct 坦率的；简明的"
+    ]
+  },
+  {
+    "name": "halt",
+    "trans": [
+      "v. stop, block （使）停止；阻止"
+    ]
+  },
+  {
+    "name": "suspect",
+    "trans": [
+      "v. guess, think it likely; doubt, be suspicious of 推测；怀疑"
+    ]
+  },
+  {
+    "name": "renovate",
+    "trans": [
+      "v. repair, refresh, reinvigorate 修复；翻新"
+    ]
+  },
+  {
+    "name": "hallmark",
+    "trans": [
+      "n. mark of quality; official mark 品质保证；特点"
+    ]
+  },
+  {
+    "name": "slant",
+    "trans": [
+      "v. tilt, be at an angle; distort, bias, twist 倾斜；歪曲（报道）"
+    ]
+  },
+  {
+    "name": "tilt",
+    "trans": [
+      "v. lean, slope; change in favor of 倾斜；向...倾斜 （有利于）"
+    ]
+  },
+  {
+    "name": "yearn",
+    "trans": [
+      "v. long, crave, pine 渴望"
+    ]
+  },
+  {
+    "name": "populate",
+    "trans": [
+      "v. inhabit; fill with 居住于；占据"
+    ]
+  },
+  {
+    "name": "sanitize",
+    "trans": [
+      "v. make clean; make acceptable 消毒；净化"
+    ]
+  },
+  {
+    "name": "forecast",
+    "trans": [
+      "v. predict, estimate, foretell, presage 预测；预言；预报"
+    ]
+  },
+  {
+    "name": "monitor",
+    "trans": [
+      "v. observe, listen to, check regularly 监测；监听"
+    ]
+  },
+  {
+    "name": "inculcate",
+    "trans": [
+      "v. instill, teach, impress on one's mind 灌输；教导"
+    ]
+  },
+  {
+    "name": "abbreviate",
+    "trans": [
+      "v. shorten ( a word, phrase, or text) 缩写；缩短"
+    ]
+  },
+  {
+    "name": "authoritative",
+    "trans": [
+      "adj. forceful; reliable 专断的；权威的"
+    ]
+  },
+  {
+    "name": "obedient",
+    "trans": [
+      "adj. compliant, malleable, docile, submissive 服从的；听话的"
+    ]
+  },
+  {
+    "name": "scarce",
+    "trans": [
+      "adj. insufficient, rare 缺乏的；稀有的"
+    ]
+  },
+  {
+    "name": "complacency",
+    "trans": [
+      "adj. smugness, self-satisfaction 自满"
+    ]
+  },
+  {
+    "name": "supplement",
+    "trans": [
+      "v. add an extra element or amount to 增补；补充"
+    ]
+  },
+  {
+    "name": "divisive",
+    "trans": [
+      "adj. causing disagreement 引起分歧的；制造分裂的"
+    ]
+  },
+  {
+    "name": "provisional",
+    "trans": [
+      "adj. temporary or conditional 临时的；暂定的"
+    ]
+  },
+  {
+    "name": "strife",
+    "trans": [
+      "n. conflict 冲突；纠纷"
+    ]
+  },
+  {
+    "name": "distinct",
+    "trans": [
+      "adj. clear, easily perceived; different 明确的；不同的"
+    ]
+  },
+  {
+    "name": "foment",
+    "trans": [
+      "v. stir up, instigate; provoke 挑起；煽动"
+    ]
+  },
+  {
+    "name": "hasty",
+    "trans": [
+      "adj. hurried; rash 匆忙的；草率的"
+    ]
+  },
+  {
+    "name": "reminiscent",
+    "trans": [
+      "adj. evocative of, suggesting by resemblance 让人联想到...的"
+    ]
+  },
+  {
+    "name": "enmity",
+    "trans": [
+      "n. hostility, animosity, antagonism 敌意"
+    ]
+  },
+  {
+    "name": "stubborn",
+    "trans": [
+      "adj. obstinate, obdurate, headstrong 固执的"
+    ]
+  },
+  {
+    "name": "insolent",
+    "trans": [
+      "adj. rude, impudent, impertinent 粗鲁无礼的"
+    ]
+  },
+  {
+    "name": "diffusion",
+    "trans": [
+      "n. dispersal, scattering, spreading, dissemination 扩散，传播"
+    ]
+  },
+  {
+    "name": "extemporaneous",
+    "trans": [
+      "adj. improvised, impromptu, spontaneous 即兴的；未准备的"
+    ]
+  },
+  {
+    "name": "inconsolable",
+    "trans": [
+      "adj. heartbroken, unable to be comforted 伤心欲绝的"
+    ]
+  },
+  {
+    "name": "apprehend",
+    "trans": [
+      "v. arrest; understand or perceive 逮捕；意识"
+    ]
+  },
+  {
+    "name": "denote",
+    "trans": [
+      "v. indicate, suggest 表示；意味着（明示）"
+    ]
+  },
+  {
+    "name": "headstrong",
+    "trans": [
+      "adj. willful, perverse, obstinate 任性的；固执的"
+    ]
+  },
+  {
+    "name": "meddlesome",
+    "trans": [
+      "adj. interfering 爱管闲事的"
+    ]
+  },
+  {
+    "name": "enact",
+    "trans": [
+      "v. put into law; put into practice; act out (a role) 立法；实施；扮演"
+    ]
+  },
+  {
+    "name": "annul",
+    "trans": [
+      "v. declare invalid 宣布无效"
+    ]
+  },
+  {
+    "name": "attain",
+    "trans": [
+      "v. achieve, reach 获得；达到"
+    ]
+  },
+  {
+    "name": "barricade",
+    "trans": [
+      "n. barrier, obstacle 路障；障碍 v. obstruct, blockade 堵住"
+    ]
+  },
+  {
+    "name": "revert",
+    "trans": [
+      "v. return, reply 恢复；回复"
+    ]
+  },
+  {
+    "name": "captivate",
+    "trans": [
+      "v. enthrall, enchant, charm 迷住"
+    ]
+  },
+  {
+    "name": "indecision",
+    "trans": [
+      "n. indecisiveness, hesitancy, irresolution 犹豫不决"
+    ]
+  },
+  {
+    "name": "convergence",
+    "trans": [
+      "n. (lines) meeting at a point, intersecting, crossing；becoming similar 相交；汇聚；趋于一致"
+    ]
+  },
+  {
+    "name": "expiration",
+    "trans": [
+      "n. ending of a fixed period 期满；到期截止"
+    ]
+  },
+  {
+    "name": "withhold",
+    "trans": [
+      "v. refuse to give; suppress, hold back拒绝给予，保留（不给）；抑制（情感）"
+    ]
+  },
+  {
+    "name": "relinquish",
+    "trans": [
+      "v. renounce, give up 放弃"
+    ]
+  },
+  {
+    "name": "surrender",
+    "trans": [
+      "v. give in, yield; give up 投降；屈服；交出"
+    ]
+  },
+  {
+    "name": "absorb",
+    "trans": [
+      "v. incorporate; understand fully; take up 吸收；掌握；占据"
+    ]
+  },
+  {
+    "name": "defer",
+    "trans": [
+      "v. postpone; yield, submit 推迟；听从"
+    ]
+  },
+  {
+    "name": "intermingle",
+    "trans": [
+      "v. mixt or mingle together 混合"
+    ]
+  },
+  {
+    "name": "correspond",
+    "trans": [
+      "v. match up；exchange letters 相符；通信"
+    ]
+  },
+  {
+    "name": "deterrent",
+    "trans": [
+      "n. discouragement, dissuasion 威慑物"
+    ]
+  },
+  {
+    "name": "acquiesce",
+    "trans": [
+      "v. accept something reluctantly but without protest 默许"
+    ]
+  },
+  {
+    "name": "oscillate",
+    "trans": [
+      "v. sway, waver 摇摆；犹豫"
+    ]
+  },
+  {
+    "name": "prompt",
+    "trans": [
+      "v. induce, elicit, remind 促使；提醒/提词 adj. immediate 立即的；及时的"
+    ]
+  },
+  {
+    "name": "abrasive",
+    "trans": [
+      "adj. grinding, rubbing; harsh, caustic 研磨的，摩擦的；粗鲁的"
+    ]
+  },
+  {
+    "name": "outspoken",
+    "trans": [
+      "adj. forthright, frank 直言不讳的"
+    ]
+  },
+  {
+    "name": "esoteric",
+    "trans": [
+      "adj. obscure, abstruse, arcane 深奥的；难懂的"
+    ]
+  },
+  {
+    "name": "domination",
+    "trans": [
+      "n. dominance, control, power, mastery 主宰；统治"
+    ]
+  },
+  {
+    "name": "diversion",
+    "trans": [
+      "n. distraction, entertainment, redirection 转移注意力的事物；消遣；转向"
+    ]
+  },
+  {
+    "name": "sponsor",
+    "trans": [
+      "n. backer, patron 资助者 v. finance, fund 资助；支持"
+    ]
+  },
+  {
+    "name": "fancy",
+    "trans": [
+      "v. desire; think, imagine 想要，爱慕；认为，幻想"
+    ]
+  },
+  {
+    "name": "clandestine",
+    "trans": [
+      "adj. conducted with secrecy; surreptitious 秘密的；暗中的"
+    ]
+  },
+  {
+    "name": "surreptitious",
+    "trans": [
+      "adj. stealthy; clandestine 偷偷进行的"
+    ]
+  },
+  {
+    "name": "succinct",
+    "trans": [
+      "adj. concise; expressed clearly and in a few words 简明的"
+    ]
+  },
+  {
+    "name": "preempt",
+    "trans": [
+      "vt. act to prevent; occupy; replace 先发制人；抢占；取代"
+    ]
+  },
+  {
+    "name": "subsume",
+    "trans": [
+      "v. include or absorb 把...归入或包括在内"
+    ]
+  },
+  {
+    "name": "attenuate",
+    "trans": [
+      "v. lessen or weaken (as in amount, force, or magnitude) 使变薄；使减弱/降低"
+    ]
+  },
+  {
+    "name": "portend",
+    "trans": [
+      "v. presage, foreshadow, foretell 预示"
+    ]
+  },
+  {
+    "name": "thwart",
+    "trans": [
+      "v. prevent; frustrate 阻挠；挫败"
+    ]
+  },
+  {
+    "name": "malign",
+    "trans": [
+      "adj. evil in nature or effect; harmful 恶意的；有害的 v. to say bad things about somebody/something publicly; slander 诽谤；污蔑"
+    ]
+  },
+  {
+    "name": "ponder",
+    "trans": [
+      "v. to think about something carefully; consider 仔细考虑；衡量"
+    ]
+  },
+  {
+    "name": "debris",
+    "trans": [
+      "n. remains, scrap, residue, remnant 残骸；残留物"
+    ]
+  },
+  {
+    "name": "remembrance",
+    "trans": [
+      "n. the act of remembering an event in the past or a person who is dead 纪念；回忆"
+    ]
+  },
+  {
+    "name": "incompatible",
+    "trans": [
+      "adj. inconsistent; not in harmony; mismatched 不兼容的；不和谐的"
+    ]
+  },
+  {
+    "name": "calculation",
+    "trans": [
+      "n. evaluation, computation, reckoning 估计，考虑，计算"
+    ]
+  },
+  {
+    "name": "courtesy",
+    "trans": [
+      "n. polite behaviour that shows respect for other people 礼貌；礼节"
+    ]
+  },
+  {
+    "name": "prescient",
+    "trans": [
+      "adj. knowing or appearing to know about things before they happen 有预知能力的；有先⻅之明的"
+    ]
+  },
+  {
+    "name": "articulate",
+    "trans": [
+      "v. express; communicate 清晰明确地表达 adj. eloquent; having or showing the ability to speak fluently and coherently 表达清楚的"
+    ]
+  },
+  {
+    "name": "iconoclastic",
+    "trans": [
+      "adj. nonconformist, skeptical, subversive 反传统的"
+    ]
+  },
+  {
+    "name": "prefigure",
+    "trans": [
+      "v. foreshadow, presage 预示"
+    ]
+  },
+  {
+    "name": "preoccupied",
+    "trans": [
+      "preoccupied (with) thinking and/or worrying continuously about something 专注于；全神贯注于"
+    ]
+  },
+  {
+    "name": "inattentive",
+    "trans": [
+      "adj. distracted, negligent 不注意的；漠视的"
+    ]
+  },
+  {
+    "name": "irrespective of",
+    "trans": [
+      "regardless of 不考虑......"
+    ]
+  },
+  {
+    "name": "ebb",
+    "trans": [
+      "v. decline, recede 衰退；退潮"
+    ]
+  },
+  {
+    "name": "succession",
+    "trans": [
+      "n. series, sequence; inheritance; line of descent 一连串；连续；继承；继承顺序"
+    ]
+  },
+  {
+    "name": "apparent",
+    "trans": [
+      "adj. obvious, evident; seeming real or true 明显的；表面上的"
+    ]
+  },
+  {
+    "name": "salvage",
+    "trans": [
+      "vt. rescue, save, preserve 挽回；抢救"
+    ]
+  },
+  {
+    "name": "amend",
+    "trans": [
+      "vt. correct, improve 纠正；改进"
+    ]
+  },
+  {
+    "name": "restrain",
+    "trans": [
+      "vt. control, prevent, curb 抑制；制止"
+    ]
+  },
+  {
+    "name": "guarantee",
+    "trans": [
+      "n./v. warrant; promise 保证"
+    ]
+  },
+  {
+    "name": "foreground",
+    "trans": [
+      "vt. make ... the most prominent or important feature 给予...突出的地位"
+    ]
+  },
+  {
+    "name": "eschew",
+    "trans": [
+      "vt. deliberately avoid; abstain from 戒绝；避开"
+    ]
+  },
+  {
+    "name": "transience",
+    "trans": [
+      "adj. lasting only for a short time 短暂；转瞬即逝"
+    ]
+  },
+  {
+    "name": "definitive",
+    "trans": [
+      "adj. conclusive, final, decisive; authoritative 最终的；最权威的"
+    ]
+  },
+  {
+    "name": "partiality",
+    "trans": [
+      "n. unfair bias in favor of someone or something; a particular liking 偏袒；偏爱"
+    ]
+  },
+  {
+    "name": "secrete",
+    "trans": [
+      "vt. produce and discharge (a substance) 分泌；to conceal or hide 藏匿"
+    ]
+  },
+  {
+    "name": "elusive",
+    "trans": [
+      "adj. difficult to grasp, define, or remember 难以获得的；难以描述的；难记的"
+    ]
+  },
+  {
+    "name": "predate",
+    "trans": [
+      "vt. exist or occur at a date earlier than ... 早于..."
+    ]
+  },
+  {
+    "name": "preserve",
+    "trans": [
+      "vt. conserve, maintain, protect 保护；保持"
+    ]
+  },
+  {
+    "name": "expound",
+    "trans": [
+      "v. to explain by setting forth in careful and often elaborate detail 解释"
+    ]
+  },
+  {
+    "name": "caricature",
+    "trans": [
+      "n. a funny drawing or picture of somebody that exaggerates some of their features; intentional distortion; parody 漫画；讽刺肖像画；拙劣模仿 vt. to show a person in a ridiculous way 讽刺；丑化；滑稽模仿"
+    ]
+  },
+  {
+    "name": "localize",
+    "trans": [
+      "vt. identify the location of; concentrate on a spot; restrict to an area; decentralize control of 使局部化；使地方化"
+    ]
+  },
+  {
+    "name": "proprietary",
+    "trans": [
+      "adj. privately owned; used with an exclusive property right 私有的；有专利权的；独占的"
+    ]
+  },
+  {
+    "name": "excise",
+    "trans": [
+      "vt. remove by cutting 切除 n. tax 税"
+    ]
+  },
+  {
+    "name": "cryptic",
+    "trans": [
+      "adj. deliberately mysterious; secret; using codes 秘密的；隐秘的"
+    ]
+  },
+  {
+    "name": "haughty",
+    "trans": [
+      "adj. condescending; showing arrogant superiority 傲慢的；目中无人的"
+    ]
+  },
+  {
+    "name": "authenticate",
+    "trans": [
+      "vt. confirm genuineness or truth of; establish as valid 证明...是真实可信的"
+    ]
+  },
+  {
+    "name": "contemporary",
+    "trans": [
+      "adj. modern, existing now; of same age 当代的；同时代的"
+    ]
+  },
+  {
+    "name": "misgiving",
+    "trans": [
+      "n. feeling of doubt or apprehension 疑虑"
+    ]
+  },
+  {
+    "name": "retrospective",
+    "trans": [
+      "adj. reviewing past; applying to past events 回顾的；有追溯效力的 n. exhibition of past works 回顾展"
+    ]
+  },
+  {
+    "name": "counterproductive",
+    "trans": [
+      "adj. having the opposite effect 事与愿违的"
+    ]
+  },
+  {
+    "name": "multifaceted",
+    "trans": [
+      "adj. with diverse qualities; having many sides 多方面的"
+    ]
+  },
+  {
+    "name": "multifarious",
+    "trans": [
+      "adj. diverse 多样的；多元化的"
+    ]
+  },
+  {
+    "name": "circumscribe",
+    "trans": [
+      "vt. restrict, limit 限制"
+    ]
+  },
+  {
+    "name": "exuberant",
+    "trans": [
+      "adj. full of enthusiasm; lavish; abundant 兴高采烈的；繁茂的；充沛的"
+    ]
+  },
+  {
+    "name": "undiscerning",
+    "trans": [
+      "adj. not showing good judgment and good taste 迟钝的；无辨别能力的；没有眼力的"
+    ]
+  },
+  {
+    "name": "inimitable",
+    "trans": [
+      "adj. impossible to imitate; unrivaled 无法模仿的;无与伦比的"
+    ]
+  },
+  {
+    "name": "surrogate",
+    "trans": [
+      "adj. replacing 替代的；代理的 n. substitute 替代"
+    ]
+  },
+  {
+    "name": "omen",
+    "trans": [
+      "n. prophetic sign; presage 前兆；预兆"
+    ]
+  },
+  {
+    "name": "exemplar",
+    "trans": [
+      "n. typical example; ideal example 典范；榜样"
+    ]
+  },
+  {
+    "name": "paradox",
+    "trans": [
+      "n. a self-contradictory statement 矛盾；悖论"
+    ]
+  },
+  {
+    "name": "tantamount",
+    "trans": [
+      "adj. equivalent to; same as 等于；近似"
+    ]
+  },
+  {
+    "name": "occlude",
+    "trans": [
+      "vt. block; stop up 阻塞"
+    ]
+  },
+  {
+    "name": "pertinent",
+    "trans": [
+      "adj. relevant 相关的；恰当的"
+    ]
+  },
+  {
+    "name": "amenable",
+    "trans": [
+      "adj. willing to cooperate; readily reacting to suggestions and influences 愿意合作的；愿意顺从或遵从...的"
+    ]
+  },
+  {
+    "name": "retrieve",
+    "trans": [
+      "vt. get back; restore; get data 找回；检索（储存的信息）"
+    ]
+  },
+  {
+    "name": "import",
+    "trans": [
+      "vt. bring in from abroad; imply 进口；暗示 n. something imported; true significance 进口；意义"
+    ]
+  },
+  {
+    "name": "cohesion",
+    "trans": [
+      "n. joining together 凝聚力"
+    ]
+  },
+  {
+    "name": "elasticity",
+    "trans": [
+      "n. flexibility; ability to stretch 弹性"
+    ]
+  },
+  {
+    "name": "contortion",
+    "trans": [
+      "n. twisting; complex manipulation 扭曲；歪曲"
+    ]
+  },
+  {
+    "name": "taxonomy",
+    "trans": [
+      "n. classification 分类法"
+    ]
+  },
+  {
+    "name": "excursion",
+    "trans": [
+      "n. short trip 短途旅行"
+    ]
+  },
+  {
+    "name": "obsolescence",
+    "trans": [
+      "n. becoming old-fashioned and no longer useful 过时；废弃"
+    ]
+  },
+  {
+    "name": "diminution",
+    "trans": [
+      "n. becoming smaller or lower 缩减"
+    ]
+  },
+  {
+    "name": "entrench",
+    "trans": [
+      "vt. to establish; to fix firmly 牢固地确立"
+    ]
+  },
+  {
+    "name": "indistinguishable",
+    "trans": [
+      "adj. impossible to notice differences 难以区分的"
+    ]
+  },
+  {
+    "name": "intermittent",
+    "trans": [
+      "adj. occurring at irregular intervals 间歇的；断断续续的"
+    ]
+  },
+  {
+    "name": "archetype",
+    "trans": [
+      "n. a typical example; an original model 典型；原型"
+    ]
+  },
+  {
+    "name": "replica",
+    "trans": [
+      "n. a copy or reproduction 复制品"
+    ]
+  },
+  {
+    "name": "beneficiary",
+    "trans": [
+      "n. somebody who receives a benefit 受益者"
+    ]
+  },
+  {
+    "name": "antithesis",
+    "trans": [
+      "n. the exact opposite 对立面；对照"
+    ]
+  },
+  {
+    "name": "habituated",
+    "trans": [
+      "adj. accustomed 习惯于...的"
+    ]
+  },
+  {
+    "name": "composure",
+    "trans": [
+      "n. being calm, confident, and in control 镇定自若"
+    ]
+  },
+  {
+    "name": "hostile",
+    "trans": [
+      "adj. very unfriendly; strongly opposed 有敌意的；不友善的"
+    ]
+  },
+  {
+    "name": "confidentiality",
+    "trans": [
+      "n. the fact of private information being kept secret 保密；机密性"
+    ]
+  },
+  {
+    "name": "assurance",
+    "trans": [
+      "n. certainty; confidence; pledge or promise 确信；信心；保证"
+    ]
+  },
+  {
+    "name": "efface",
+    "trans": [
+      "vt. remove from recognition or memory; behave humbly 抹去；使自己不被注意"
+    ]
+  },
+  {
+    "name": "deploy",
+    "trans": [
+      "vt. put into use; to move military forces or weapons 调用；部署"
+    ]
+  },
+  {
+    "name": "projection",
+    "trans": [
+      "n. representation; estimate 投射，表现；预测"
+    ]
+  },
+  {
+    "name": "elimination",
+    "trans": [
+      "n. the process of removing something 排除；根除"
+    ]
+  },
+  {
+    "name": "instinctive",
+    "trans": [
+      "adj. natural; involuntary 天生的；凭直觉的"
+    ]
+  },
+  {
+    "name": "undertake",
+    "trans": [
+      "vt. make a commitment to do something; take responsibility for and begin to do something 承揽；着手，开始做"
+    ]
+  },
+  {
+    "name": "impose",
+    "trans": [
+      "vt. officially force a rule; compel or enforce 强加；强行实施"
+    ]
+  },
+  {
+    "name": "encompass",
+    "trans": [
+      "vt. include 包含；涵盖"
+    ]
+  },
+  {
+    "name": "end",
+    "trans": [
+      "n. goal; termination; death 目标；结束; 死亡"
+    ]
+  },
+  {
+    "name": "facilitate",
+    "trans": [
+      "vt. make ... possible or easier 促进；为...提供便利"
+    ]
+  },
+  {
+    "name": "gratification",
+    "trans": [
+      "n. pleasure, satisfaction 喜悦；满意"
+    ]
+  },
+  {
+    "name": "malleable",
+    "trans": [
+      "adj. easily influenced; able to be shaped or bent 易受影响的；有延展性的，有韧性的"
+    ]
+  },
+  {
+    "name": "replete (with)",
+    "trans": [
+      "adj. filled (with), full (of) 充满...的"
+    ]
+  }
+]
